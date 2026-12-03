@@ -41,7 +41,3 @@ Il est interdit de revenir sur les lieux d'une scène non terminée après la mo
 Si un adversaire décide de soigner votre personnage, une demande de téléportation doit être adressée au staff.
 
 Cette règle permet d'éviter qu'un joueur revienne sur une scène dont son personnage ne devrait plus avoir connaissance ou qu'il profite de sa mort pour récupérer des objets.
-
----
-
-[← Sommaire du guide](./index.md)

@@ -1,0 +1,49 @@
+{% extends "main.html" %}
+
+{#
+  Page d'accueil : le bandeau et les cartes de destination sont de la navigation,
+  pas du contenu. Ils vivent donc ici, dans le gabarit, et non dans docs/index.md.
+  Les cibles sont déclarées une fois, en haut.
+#}
+
+{% set destinations = [
+  {
+    "titre": "Jouer sur le serveur",
+    "resume": "Créer un personnage crédible, jouer une scène, Fear RP et Pain RP, affrontements, mort RP, coma, règles de vie, staff et glossaire.",
+    "lien": "guide/01-bienvenue/",
+    "action": "Premiers pas"
+  },
+  {
+    "titre": "Jouer ensemble",
+    "resume": "La narration collective, le conflit et ses limites, la mémoire du monde, le jeu en groupe, le streaming et l'économie.",
+    "lien": "avant-propos/",
+    "action": "Avant-propos"
+  }
+] %}
+
+{% block content %}
+<div class="hero">
+  <h1>{{ config.site_name }}</h1>
+  <p>{{ config.site_description }}</p>
+  <p class="hero-actions">
+    <a class="md-button md-button--primary" href="{{ 'guide/01-bienvenue/' | url }}">Commencer</a>
+    <a class="md-button" href="{{ 'avant-propos/' | url }}">Les principes</a>
+  </p>
+</div>
+
+<div class="md-typeset">
+  <div class="grid cards">
+    <ul>
+      {% for d in destinations %}
+      <li>
+        <p><strong>{{ d.titre }}</strong></p>
+        <p>{{ d.resume }}</p>
+        <p><a href="{{ d.lien | url }}">{{ d.action }} →</a></p>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</div>
+
+{{ page.content }}
+{% endblock %}

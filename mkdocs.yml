@@ -8,6 +8,7 @@ use_directory_urls: true
 theme:
   name: material
   language: fr
+  custom_dir: overrides
   font: false
   palette:
     - media: "(prefers-color-scheme: light)"

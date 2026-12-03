@@ -101,7 +101,3 @@ Tout joueur peut demander une pause ou l'arrêt d'une scène en OOC, à tout mom
 Demander l'arrêt n'est pas une défaite du personnage. C'est un joueur qui prend soin de son expérience de jeu, et cela ne se commente pas.
 
 Le règlement indique de quelle manière signaler une pause.
-
----
-
-[← Retour au sommaire](./index.md)

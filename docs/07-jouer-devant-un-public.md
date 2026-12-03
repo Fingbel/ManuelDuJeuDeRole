@@ -51,7 +51,3 @@ Ne révélez pas en direct des informations obtenues hors jeu, par exemple une c
 En cas de malaise, parlez-en. Qu'on soit streamer ou joueur d'une scène diffusée, mieux vaut en discuter calmement et hors jeu, puis contacter le staff si cela ne suffit pas.
 
 Les règles précises sur la diffusion (délai exigé, scènes interdites de stream, sanctions) sont fixées par le règlement du serveur.
-
----
-
-[← Retour au sommaire](./index.md)

@@ -20,7 +20,3 @@ Vous retrouverez régulièrement certains termes utilisés par les joueurs et le
 | Haine HRP | Entrer en conflit RP pour des raisons personnelles ou extérieures au jeu. |
 | TP | Téléportation. Commande réservée au staff. |
 | Rétention de loot | Accumuler ou conserver du butin sans justification valable. |
-
----
-
-[← Sommaire du guide](./index.md)

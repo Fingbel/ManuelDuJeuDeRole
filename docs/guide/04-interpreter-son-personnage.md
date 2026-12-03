@@ -33,7 +33,3 @@ Sauter de plusieurs étages et repartir en courant comme si de rien n'était en 
 Mais cela concerne aussi les situations moins spectaculaires : un personnage épuisé qui continue à se battre sans difficulté, un blessé qui ignore ses douleurs ou quelqu'un qui accomplit une action qui dépasse largement ses capacités.
 
 Gardez à l'esprit que votre personnage est un survivant, pas un super-héros.
-
----
-
-[← Sommaire du guide](./index.md)

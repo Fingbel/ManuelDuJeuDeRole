@@ -31,7 +31,3 @@ Pendant une scène RP, évitez de sortir de votre personnage pour discuter avec 
 Si vous avez besoin de communiquer quelque chose hors RP, essayez de le faire sans interrompre l'immersion des personnes présentes : éloignez-vous de la scène ou trouvez une manière de vous faire comprendre.
 
 Le double vocal est également interdit. Vous ne devez pas utiliser Discord, Teamspeak ou un autre programme vocal en parallèle de la communication en jeu. Les informations doivent circuler par les systèmes prévus sur le serveur.
-
----
-
-[← Sommaire du guide](./index.md)

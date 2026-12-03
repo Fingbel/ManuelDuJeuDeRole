@@ -25,7 +25,3 @@ Posez vos questions hors jeu. Si vous ne savez pas comment faire ou si quelque c
 Vous avez le droit de vous tromper. Un personnage maladroit ou perdu, c'est un bon personnage de départ.
 
 Le reste de ce guide vous aidera à comprendre ce que vous pouvez attendre des autres joueurs, et ce qu'ils attendent de vous.
-
----
-
-[← Sommaire du guide](./index.md)

@@ -19,7 +19,3 @@ Les grands groupes portent plus de responsabilité. Ce qui est un coup de force 
 Un groupe vit de ses nouveaux membres. Accueillir un joueur débutant, lui donner de quoi jouer et lui laisser le temps de trouver sa place compte autant que le recrutement lui-même.
 
 Recruter ne donne pas un droit de regard sur le jeu du recruté. Un personnage peut quitter un groupe, s'en éloigner ou changer de camp, comme il le ferait dans la vie, sans que cela soit une trahison hors jeu.
-
----
-
-[← Retour au sommaire](./index.md)

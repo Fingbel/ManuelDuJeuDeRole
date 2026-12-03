@@ -55,7 +55,3 @@ Un bon conflit ne s'intensifie pas sans cesse. Il connaît des accalmies, change
 Évitez d'entretenir une intrigue en multipliant les provocations ou les événements spectaculaires. Les conséquences d'un événement sont souvent plus intéressantes que sa répétition.
 
 Savoir faire évoluer une situation, c'est aussi reconnaître qu'elle arrive à son terme. Un conflit qui se termine n'a pas échoué : il a créé des relations, modifié des équilibres et fait naître d'autres histoires.
-
----
-
-[← Retour au sommaire](./index.md)

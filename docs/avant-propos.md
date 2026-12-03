@@ -7,7 +7,3 @@ Il y a mille façons d'y jouer. Certains aiment le quotidien, les relations et l
 Ce manuel ne définit pas une manière idéale de jouer. Il pose quelques principes sur l'interprétation, la narration commune, le conflit et ses limites. Chacun est libre de jouer son personnage comme il l'entend, mais cette liberté s'exerce toujours dans un monde que l'on partage avec les autres.
 
 Lire ce manuel. Il décrit un état d'esprit, pas une liste d'interdits. Les règles précises, les sanctions et les procédures se trouvent dans le règlement du serveur. En cas de contradiction, le règlement prévaut.
-
----
-
-[← Retour au sommaire](./index.md)

@@ -51,7 +51,3 @@ Laissez des petits acteurs exister. Un artisan, un revendeur ou un échangeur mo
 Ne profitez pas de l'inexpérience. Un débutant qui ne connaît pas encore les usages n'est pas une cible. Dites-lui ce que vaut la chose, ou jouez le marchand malin sans le plumer à chaque fois.
 
 Un monopole est un jeu à deux. Contrôler une ressource peut être passionnant en fiction, à condition que les autres aient des moyens de réagir : se passer de la ressource, la remplacer, négocier, s'unir (voir [le nombre ne donne pas de droits supplémentaires](06-jouer-en-groupe.md#poids-du-nombre)).
-
----
-
-[← Retour au sommaire](./index.md)

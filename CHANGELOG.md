@@ -18,6 +18,12 @@ Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) ; les ve
 
 ### Modifié
 
+- Séparation du contenu et de la navigation : les fichiers Markdown ne contiennent plus que
+  le titre et la prose. Les liens de retour au sommaire, les sommaires internes et le
+  sommaire détaillé de l'accueil sont supprimés ; la navigation est assurée par les onglets,
+  la barre latérale, les liens précédent/suivant et la recherche. Le bandeau et les cartes de
+  l'accueil sont déplacés dans `overrides/home.html`.
+- Fins de ligne normalisées en LF dans tout `docs/`.
 - Dédoublonnage des deux documents : « Pour bien débuter » est fusionné dans
   « Bienvenue dans le jeu de rôle » (section *Premiers pas*), et le petit glossaire du manuel est
   supprimé au profit de celui du guide, qui est plus complet.

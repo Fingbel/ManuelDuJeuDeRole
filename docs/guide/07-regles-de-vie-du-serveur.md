@@ -15,7 +15,3 @@ Si vous rencontrez un problème nécessitant un remboursement, vous devez fourni
 Il existe des logiciels permettant d'enregistrer automatiquement les dernières minutes de jeu, comme Medal. Cela peut être particulièrement utile si vous rencontrez un problème inattendu.
 
 Tout litige doit être accompagné de preuves vidéo valables.
-
----
-
-[← Sommaire du guide](./index.md)

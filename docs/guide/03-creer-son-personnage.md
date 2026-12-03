@@ -25,7 +25,3 @@ Votre personnage arrive dans un monde qu'il doit découvrir. Il ne connaît pas 
 Même si vous avez déjà joué un autre personnage sur le serveur, vous devez faire la distinction entre vos connaissances et celles de votre nouveau survivant.
 
 C'est particulièrement important après une mort RP : votre nouveau personnage repart de zéro et ne récupère pas les connaissances de son prédécesseur.
-
----
-
-[← Sommaire du guide](./index.md)

@@ -41,7 +41,3 @@ Un conflit entre personnages ne doit pas devenir un conflit entre joueurs.
 La haine HRP, c'est entrer en conflit avec un personnage pour des raisons qui n'ont rien à voir avec le jeu : une dispute sur Discord, un désaccord entre joueurs ou une rancune personnelle.
 
 Vous pouvez détester un personnage sans détester le joueur qui l'interprète. Gardez cette distinction à l'esprit, particulièrement lorsque les scènes deviennent tendues.
-
----
-
-[← Sommaire du guide](./index.md)
