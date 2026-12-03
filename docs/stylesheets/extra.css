@@ -1,3 +1,35 @@
+/* ------------------------------------------------------------------
+   Identité visuelle : papier, encre et rouille
+   ------------------------------------------------------------------ */
+:root {
+  --prose-font: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+  --md-primary-fg-color: #4a3728;
+  --md-primary-fg-color--light: #6b5240;
+  --md-primary-fg-color--dark: #2c2019;
+  --md-accent-fg-color: #b4552d;
+  --md-accent-fg-color--transparent: #b4552d1a;
+}
+
+[data-md-color-scheme="default"] {
+  --md-default-bg-color: #fbf8f2;
+  --md-code-bg-color: #f1e9dc;
+  --md-typeset-a-color: #a4491f;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #1a1714;
+  --md-primary-fg-color--light: #2a241f;
+  --md-primary-fg-color--dark: #100e0c;
+  --md-accent-fg-color: #d97742;
+  --md-accent-fg-color--transparent: #d977421a;
+  --md-default-bg-color: #15120f;
+  --md-default-bg-color--light: #1b1714;
+  --md-default-bg-color--lighter: #211c17;
+  --md-default-bg-color--lightest: #272119;
+  --md-code-bg-color: #1e1a15;
+  --md-typeset-a-color: #e08a55;
+}
+
 /* Confort de lecture : colonne plus étroite, texte plus aéré, prose justifiée */
 
 .md-grid {
@@ -37,14 +69,40 @@
   text-align: left;
 }
 
-/* Chapitres : le titre respire */
+/* Titres : composés comme un livre, soulignés d'un filet de rouille */
 .md-typeset h1 {
-  font-weight: 600;
-  letter-spacing: -0.01em;
+  font-family: var(--prose-font);
+  font-size: 2.1rem;
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.6rem;
+}
+
+.md-typeset h1::after {
+  content: "";
+  display: block;
+  width: 3.4rem;
+  height: 3px;
+  margin-top: 0.7rem;
+  border-radius: 2px;
+  background: var(--md-accent-fg-color);
 }
 
 .md-typeset h2 {
-  margin-top: 2em;
+  font-family: var(--prose-font);
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-top: 2.4em;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.md-typeset h3 {
+  font-family: var(--prose-font);
+  font-size: 1.05rem;
+  font-weight: 700;
 }
 
 /* Sur mobile, la justification fatigue : on repasse en fer à gauche */
@@ -54,6 +112,51 @@
     hyphens: manual;
     -webkit-hyphens: manual;
   }
+}
+
+/* Page d'accueil : bandeau de titre et cartes de destination */
+.hero {
+  margin: 0 0 2.5rem;
+  padding: 2.2rem 2rem 1.7rem;
+  border-radius: 6px;
+  background: linear-gradient(160deg, var(--md-primary-fg-color) 0%, var(--md-primary-fg-color--dark) 100%);
+}
+
+.hero h1 {
+  margin: 0 0 0.4rem;
+  color: #fbf8f2;
+  font-size: 2.3rem;
+}
+
+.hero p,
+.hero .md-typeset p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #e6dbc9;
+  text-align: left;
+}
+
+.hero .md-button {
+  margin-top: 1.3rem;
+}
+
+.hero .md-button--primary {
+  background-color: var(--md-accent-fg-color);
+  border-color: var(--md-accent-fg-color);
+  color: #ffffff;
+}
+
+/* Cartes : la bordure s'allume au survol */
+.md-typeset .grid.cards > ul > li,
+.md-typeset .grid.cards > ol > li {
+  transition: border-color 150ms, box-shadow 150ms;
+}
+
+.md-typeset .grid.cards > ul > li:hover,
+.md-typeset .grid.cards > ol > li:hover {
+  border-color: var(--md-accent-fg-color);
+  box-shadow: 0 0 0 1px var(--md-accent-fg-color) inset;
 }
 
 @media print {

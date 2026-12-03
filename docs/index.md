@@ -1,13 +1,37 @@
-# Sommaire
+<div class="hero" markdown>
 
-La documentation du serveur se compose de deux textes complémentaires.
+# Documentation du serveur
 
-- **Jouer sur le serveur** est le mode d'emploi pratique : créer un personnage crédible, jouer une scène, Fear RP et Pain RP, affrontements, mort RP, coma, règles de vie du serveur, staff, glossaire.
-- **Jouer ensemble** pose les principes : l'interprétation, la narration collective, le conflit et ses limites, la mémoire du monde, le jeu en groupe. C'est un état d'esprit, pas une liste d'interdits.
+Deux textes, un seul monde : le mode d'emploi du serveur d'un côté, la réflexion sur ce que veut dire jouer ensemble de l'autre.
 
-Si vous arrivez sur le serveur et ne savez pas par où commencer, lisez d'abord [Bienvenue dans le jeu de rôle](guide/01-bienvenue.md), puis [Petit glossaire](guide/09-glossaire.md) pour les termes.
+[:material-compass: Commencer](guide/01-bienvenue.md){ .md-button .md-button--primary }
+[:material-book-open-variant: Les principes](avant-propos.md){ .md-button }
 
-## Jouer sur le serveur
+</div>
+
+<div class="grid cards" markdown>
+
+-   :material-compass:{ .lg .middle } **Jouer sur le serveur**
+
+    ---
+
+    Créer un personnage crédible, jouer une scène, Fear RP et Pain RP, affrontements, mort RP, coma, règles de vie, staff et glossaire.
+
+    [:octicons-arrow-right-24: Premiers pas](guide/01-bienvenue.md)
+
+-   :material-book-open-variant:{ .lg .middle } **Jouer ensemble**
+
+    ---
+
+    La narration collective, le conflit et ses limites, la mémoire du monde, le jeu en groupe, le streaming et l'économie.
+
+    [:octicons-arrow-right-24: Avant-propos](avant-propos.md)
+
+</div>
+
+## Sommaire détaillé
+
+### Jouer sur le serveur
 
 Le mode d'emploi du serveur : ce qu'on attend de vous en scène, les règles concrètes et les termes à connaître.
 
@@ -23,7 +47,7 @@ Le mode d'emploi du serveur : ce qu'on attend de vous en scène, les règles con
 - [9. Petit glossaire](guide/09-glossaire.md)
 - [Un dernier conseil](guide/10-un-dernier-conseil.md)
 
-## Jouer ensemble
+### Jouer ensemble
 
 Le texte de référence : pourquoi et comment jouer avec les autres, plutôt que quoi faire.
 
