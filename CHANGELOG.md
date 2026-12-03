@@ -18,6 +18,11 @@ Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) ; les ve
 
 ### Modifié
 
+- Le chapitre « Jouer devant un public » est supprimé. Il ne portait aucune règle propre au
+  serveur : tout ce qu'il énonçait découlait de la séparation entre ce que sait le joueur et ce
+  que sait son personnage, déjà traitée au chapitre 2. Son ton prescriptif — une liste de
+  consignes adressées aux streamers — n'avait pas sa place dans un texte de fond. Les chapitres
+  suivants sont renumérotés, et le principe correspondant quitte l'aide-mémoire.
 - Le glossaire devient un onglet à part entière (`docs/glossaire/`) : c'est une page de
   consultation, pas une étape de lecture. « Jouer sur le serveur » repasse à neuf sections,
   et les seize termes sont classés par ordre alphabétique.

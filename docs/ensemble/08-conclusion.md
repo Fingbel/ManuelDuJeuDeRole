@@ -1,4 +1,4 @@
-# 9. Une histoire à plusieurs
+# 8. Une histoire à plusieurs
 
 Il n'y a pas une seule bonne manière de jouer. Certains développent surtout leur personnage et ses relations, d'autres préfèrent les intrigues collectives, les responsabilités ou les situations conflictuelles. Cette diversité fait la richesse du jeu.
 

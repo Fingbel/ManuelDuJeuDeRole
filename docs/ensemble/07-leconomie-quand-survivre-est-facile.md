@@ -1,12 +1,12 @@
-# 8. L'économie quand survivre est facile
+# 7. L'économie quand survivre est facile
 
-## 8.1 — Sans rareté, pas d'économie
+## 7.1 — Sans rareté, pas d'économie
 
 Sur ce jeu, manger, se soigner et s'équiper demande relativement peu d'efforts, et il n'existe pas de monnaie centrale. Dans un tel monde, rien n'oblige les personnages à commercer : il suffit de tout ramasser et de tout stocker. L'économie se vide alors de son intérêt. Les échanges deviennent symboliques (« prends, j'en ai trop »), les prix n'ont plus d'enjeu et plus personne n'a besoin de personne.
 
 Or c'est ce besoin des autres qui fait naître les relations, les rivalités et les alliances. Quand le jeu ne fournit pas de rareté, les joueurs peuvent la créer en fiction.
 
-## 8.2 — Ce qui reste rare
+## 7.2 — Ce qui reste rare
 
 Un personnage n'a pas besoin de nourriture pour avoir quelque chose à désirer. Voici ce qui reste rare, même quand la survie est assurée :
 
@@ -22,14 +22,14 @@ Le confort et le statut. Un abri agréable, un lieu de réunion, une réputation
 
 Un personnage a donc des raisons de vouloir, de manquer ou de dépendre des autres, sans que le jeu le contraigne.
 
-## 8.3 — Jouer le besoin plutôt que le stock
+## 7.3 — Jouer le besoin plutôt que le stock
 
 Le jeu permet souvent de tout accumuler, mais votre personnage n'est pas obligé de le faire. Il peut avoir des raisons de ne pas tout ramasser, de ne pas tout garder sur lui, de préférer échanger plutôt que produire, ou d'avoir une lacune qu'il ne sait pas combler.
 
 Ce n'est pas de la mauvaise volonté, c'est de l'interprétation : un personnage qui manque de quelque chose, même quand le jeu le lui permettrait, donne de quoi jouer aux autres.
 
 
-## 8.4 — Échanger sans monnaie
+## 7.4 — Échanger sans monnaie
 
 Sans monnaie commune, la valeur d'un échange se négocie à chaque fois. C'est une occasion de jeu plus qu'un problème à résoudre :
 
@@ -41,7 +41,7 @@ Une unité de compte peut apparaître d'elle-même (une denrée, un objet couran
 
 Le doute sur la valeur fait partie du jeu. Un personnage peut se faire avoir, marchander mal ou découvrir qu'il a payé trop cher. Cela ne devient un problème que si l'autre joueur a abusé de ce que son personnage ne pouvait pas savoir.
 
-## 8.5 — Ne pas jouer l'abondance contre les autres
+## 7.5 — Ne pas jouer l'abondance contre les autres
 
 Quelqu'un qui dispose de beaucoup de ressources a un avantage réel, mais il ne devrait pas s'en servir pour étouffer le commerce des autres : inonder le marché, casser tous les prix, tout racheter pour imposer ses conditions. À l'échelle d'un serveur, cela supprime l'économie de tout le monde, y compris la sienne.
 

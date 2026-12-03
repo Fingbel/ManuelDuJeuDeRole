@@ -50,7 +50,7 @@ c'est la vérification à lancer avant de pousser.
 | --- | --- |
 | `docs/index.md` | Accueil : texte d'introduction uniquement. |
 | `docs/serveur/` | « Jouer sur le serveur » — introduction et neuf sections numérotées. |
-| `docs/ensemble/` | « Jouer ensemble » — introduction, huit chapitres, conclusion, aide-mémoire. |
+| `docs/ensemble/` | « Jouer ensemble » — introduction, sept chapitres, conclusion, aide-mémoire. |
 | `docs/glossaire/` | Le glossaire, page unique, onglet séparé. |
 | `overrides/home.html` | Gabarit de l'accueil : bandeau de titre et cartes de destination. |
 | `docs/stylesheets/extra.css` | Palette, typographie, bandeau d'accueil, cartes. |
