@@ -1,27 +1,23 @@
 # 1. Bienvenue dans le jeu de rôle
 
-Si vous découvrez le jeu de rôle, vous allez probablement entendre beaucoup de termes que vous ne connaissez pas encore : RP, HRP, Fear, Pain, Metagaming, Powergaming… Pas de panique, vous n'avez pas besoin de tout maîtriser dès votre arrivée.
+Le jeu de rôle tient en une phrase : vous créez un personnage, vous lui donnez une histoire, une personnalité et des objectifs, et vous l'interprétez dans le monde du serveur. Vous ne jouez plus seulement à Project Zomboid pour survivre : vous jouez un survivant qui cherche sa place dans un monde post-apocalyptique.
 
-Le principe du jeu de rôle est assez simple : vous allez créer un personnage, lui donner une histoire, une personnalité et des objectifs, puis l'interpréter dans le monde proposé par le serveur. Vous ne jouez plus seulement à Project Zomboid pour survivre aux zombies. Vous jouez un survivant qui essaie de trouver sa place dans un monde post-apocalyptique.
+Vous allez entendre des termes que vous ne connaissez pas encore : RP, HRP, Fear, Pain, Metagaming. Pas de panique, ils sont tous définis dans le [Petit glossaire](09-glossaire.md).
 
-Votre personnage n'est pas vous. Il peut avoir des opinions différentes, faire des erreurs, avoir peur de choses qui ne vous inquiètent pas ou prendre des décisions que vous n'auriez jamais prises à sa place. C'est justement tout l'intérêt de l'interprétation.
+Votre personnage n'est pas vous. Il peut avoir des opinions différentes, faire des erreurs, avoir peur de choses qui ne vous inquiètent pas. C'est là qu'est l'interprétation.
 
-Le jeu de rôle repose avant tout sur les interactions. Les autres joueurs ne sont pas simplement des personnages que vous croisez sur la carte : ce sont les personnes avec lesquelles vous allez construire des histoires. Certaines seront amicales, d'autres beaucoup moins. Vous pourrez former des groupes, faire des rencontres, vous disputer, négocier, vous entraider ou vous retrouver dans des situations particulièrement compliquées.
-
-Il n'y a pas de scénario à suivre ni de victoire finale à atteindre. Votre objectif est de faire vivre votre personnage et de participer à la vie du monde.
+Le jeu repose sur les autres joueurs : ce ne sont pas des figurants, ce sont eux qui construisent les histoires avec vous. Il n'y a ni scénario à suivre ni victoire à atteindre.
 
 ## Premiers pas
 
-Si vous arrivez sur le serveur, voici l'essentiel : vous n'avez rien à prouver et rien à réussir pour être « bien » en RP.
+Vous n'avez rien à prouver et rien à réussir pour être « bien » en RP.
 
-Un premier personnage simple. Un métier, un trait de caractère, une envie modeste, un défaut. Inutile d'imaginer un passé tragique ou un destin exceptionnel : le jeu lui en donnera un.
+Un premier personnage simple : un métier, un trait de caractère, une envie modeste, un défaut. Inutile d'inventer un passé tragique, le jeu lui en donnera un.
 
-Les premières soirées, c'est déjà du jeu. Se présenter, travailler, discuter, se faire des connaissances, se tromper : tout cela compte. Vous n'avez pas à attendre un événement.
+Les premières soirées sont déjà du jeu. Se présenter, travailler, discuter, se tromper : tout compte. Vous n'avez pas à attendre qu'il se passe quelque chose.
 
-Allez vers les autres. Une phrase, une question ou un service rendu suffit à lancer une scène. Ne cherchez pas à être au centre dès le début.
+Allez vers les autres. Une phrase, une question, un service rendu suffisent à lancer une scène.
 
-Posez vos questions hors jeu. Si vous ne savez pas comment faire ou si quelque chose vous met mal à l'aise, dites-le en OOC. Personne ne vous en voudra de demander.
+Posez vos questions hors jeu. Un personnage maladroit ou perdu est un bon personnage de départ.
 
-Vous avez le droit de vous tromper. Un personnage maladroit ou perdu, c'est un bon personnage de départ.
-
-Le reste de ce guide vous aidera à comprendre ce que vous pouvez attendre des autres joueurs, et ce qu'ils attendent de vous.
+Pour aller plus loin : [La narration collective](../ensemble/01-narration-collective.md).

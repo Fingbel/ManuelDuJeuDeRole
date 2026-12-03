@@ -1,43 +1,37 @@
 # 5. Jouer avec les autres
 
-Le jeu de rôle est une activité collective. Vous allez rencontrer des personnages avec leurs propres objectifs, leurs propres intérêts et parfois des opinions complètement opposées aux vôtres.
+Le jeu de rôle est une activité collective. Vous rencontrerez des personnages avec leurs propres objectifs, et parfois des intérêts opposés aux vôtres.
 
-Toutes les interactions ne seront pas forcément agréables. Vous pourrez être menacé, voler, tromper, capturer ou être capturé. Ces situations font partie du jeu, à condition que chacun respecte les règles.
+Toutes les interactions ne sont pas agréables : vous pouvez être menacé, volé, trompé, capturé. Ces situations font partie du jeu, tant que chacun respecte les règles.
 
 ## 5.1 — Chaque action entraîne des conséquences
 
-Avant d'entreprendre une action envers un autre personnage, gardez à l'esprit qu'elle peut avoir des conséquences.
+Menacer quelqu'un, le voler, attaquer un groupe, provoquer une communauté : tout cela peut entraîner une réaction. Acceptez que les autres répondent, même si leur réaction n'est pas celle que vous imaginiez.
 
-Menacer quelqu'un, voler ses affaires, attaquer un groupe ou provoquer une communauté peut entraîner une réaction. Vous devez accepter que les autres personnages répondent à vos actions, même si leurs réactions ne correspondent pas à ce que vous aviez imaginé.
-
-Cela fonctionne dans les deux sens : si vous provoquez une situation, vous devez également accepter d'en subir les conséquences.
+Cela vaut dans les deux sens : si vous provoquez une situation, vous en subissez les conséquences.
 
 ## 5.2 — Ne décidez pas à la place des autres
 
-Vous pouvez tenter une action contre un autre personnage, mais vous ne pouvez pas décider seul de tout ce qui lui arrive.
+Vous pouvez tenter une action contre un personnage, pas décider seul de ce qui lui arrive. C'est l'interdiction du Force RP : on n'impose pas une action ou une conséquence à un joueur sans lui laisser de possibilité de réaction.
 
-C'est le principe derrière l'interdiction du Force RP : vous ne devez pas imposer à un autre joueur une action ou une conséquence sans lui laisser de possibilité de réaction.
+Une menace se formule, un désarmement se tente, une prise d'otage s'organise — à condition de laisser de la place à l'interaction et aux sorties.
 
-Une menace peut être formulée, une tentative de désarmement peut être entreprise, une prise d'otage peut être organisée. Mais il faut laisser une place à l'interaction et aux possibilités de sortie.
+Les portes de sortie doivent être explicites : une rançon, une demande de travail, une autre solution clairement formulée. Refuser une porte de sortie proposée dans ce cadre est interdit.
 
-Les portes de sortie proposées à un joueur que vous retenez doivent être explicites. Une rançon, une demande de travail ou une autre solution doivent être clairement formulées. Il est interdit de refuser une porte de sortie proposée dans ce cadre.
-
-Les prises d'otages doivent également reposer sur une justification claire et logique.
+Une prise d'otage doit reposer sur une justification claire et logique.
 
 ## 5.3 — Ne refusez pas les scènes
 
-Le refus de scène consiste à refuser les interactions avec les autres joueurs.
+Refuser une scène, c'est refuser l'interaction avec les autres joueurs. Toutes les interactions doivent être jouées, même lorsqu'elles placent votre personnage dans une situation défavorable.
 
-Toutes les interactions doivent être jouées, même lorsqu'elles placent votre personnage dans une situation défavorable. Vous ne pouvez pas simplement ignorer une scène parce qu'elle ne vous arrange pas.
-
-Il existe évidemment des situations où vous ne pouvez pas rester en jeu. Si un impératif personnel ou IRL vous oblige à partir, faites-le savoir directement aux joueurs concernés.
-
-Et si un autre joueur vous indique qu'il ne peut pas jouer une scène, ne cherchez pas à forcer l'interaction. Le jeu doit rester une activité à laquelle chacun peut participer.
+Si un impératif personnel ou IRL vous oblige à partir, dites-le directement aux joueurs concernés. Et si un joueur vous indique qu'il ne peut pas jouer une scène, ne forcez pas : le jeu doit rester une activité à laquelle chacun peut participer.
 
 ## 5.4 — Jouez le conflit, pas la vengeance personnelle
 
 Un conflit entre personnages ne doit pas devenir un conflit entre joueurs.
 
-La haine HRP, c'est entrer en conflit avec un personnage pour des raisons qui n'ont rien à voir avec le jeu : une dispute sur Discord, un désaccord entre joueurs ou une rancune personnelle.
+La haine HRP, c'est entrer en conflit avec un personnage pour des raisons extérieures au jeu : une dispute sur Discord, un désaccord entre joueurs, une rancune personnelle.
 
-Vous pouvez détester un personnage sans détester le joueur qui l'interprète. Gardez cette distinction à l'esprit, particulièrement lorsque les scènes deviennent tendues.
+Vous pouvez détester un personnage sans détester celui qui l'interprète. Gardez cette distinction en tête quand les scènes deviennent tendues.
+
+Pour aller plus loin : [Le conflit comme moteur narratif](../ensemble/03-le-conflit-comme-moteur-narratif.md).

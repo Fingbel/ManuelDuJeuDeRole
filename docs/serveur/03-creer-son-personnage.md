@@ -1,27 +1,21 @@
 # 3. Créer son personnage
 
-Avant de vous lancer dans l'aventure, prenez quelques minutes pour réfléchir à la personne que vous allez incarner.
-
-Vous n'avez pas besoin d'écrire une biographie de plusieurs pages. Quelques éléments suffisent pour commencer : d'où vient votre personnage, ce qu'il faisait avant l'apocalypse, ce qu'il cherche aujourd'hui et comment il réagit face aux autres.
-
-Essayez surtout de créer quelqu'un qui puisse trouver sa place dans le monde.
+Quelques minutes suffisent : d'où vient votre personnage, ce qu'il faisait avant l'apocalypse, ce qu'il cherche aujourd'hui, comment il réagit face aux autres. Il n'y a pas de biographie à écrire, juste quelqu'un qui puisse trouver sa place dans le monde.
 
 ## 3.1 — Un personnage crédible
 
-Votre personnage est un survivant ordinaire dans un monde particulièrement difficile. Il peut être débrouillard, courageux, intelligent ou avoir quelques compétences utiles, mais il doit aussi avoir ses limites.
+Votre personnage est un survivant ordinaire. Il peut être débrouillard, courageux, avoir quelques compétences utiles, mais il doit avoir des limites.
 
-Les personnages invincibles, capables de tout faire ou de tout savoir, ne sont pas adaptés au serveur. Un personnage peut avoir une spécialité, mais il ne devrait pas être à la fois agriculteur, mécanicien, forgeron, médecin et expert en toutes les situations.
+Un personnage capable de tout faire ou de tout savoir n'est pas adapté au serveur. Une spécialité, oui ; agriculteur, mécanicien, forgeron, médecin et expert en toutes choses, non.
 
-Les faiblesses et les lacunes sont aussi intéressantes à jouer que les compétences. Elles créent des occasions de rencontrer d'autres joueurs et de dépendre les uns des autres.
+Les faiblesses sont aussi intéressantes à jouer que les compétences : elles créent des occasions de rencontrer les autres et de dépendre d'eux.
 
-Évitez également de créer un personnage directement inspiré d'une célébrité, d'un personnage historique ou d'une figure de fiction. Les jeux de mots, les noms de métiers évidents et les noms volontairement comiques sont également interdits.
-
-Enfin, il n'est pas possible de créer un personnage sourd.
+Sont interdits : les personnages inspirés d'une célébrité, d'une figure historique ou de fiction, les jeux de mots, les noms de métier évidents et les noms volontairement comiques. Un personnage sourd n'est pas possible.
 
 ## 3.2 — Vous ne connaissez pas encore tout le monde
 
-Votre personnage arrive dans un monde qu'il doit découvrir. Il ne connaît pas automatiquement les communautés, les organisations ou les personnes qui y vivent.
+Votre personnage découvre le monde : il ne connaît pas d'office les communautés, les organisations ni les personnes qui y vivent.
 
-Même si vous avez déjà joué un autre personnage sur le serveur, vous devez faire la distinction entre vos connaissances et celles de votre nouveau survivant.
+Si vous avez déjà joué un autre personnage sur le serveur, faites la différence entre vos connaissances et les siennes. C'est encore plus vrai après une mort RP : le nouveau personnage repart de zéro et ne récupère rien de son prédécesseur.
 
-C'est particulièrement important après une mort RP : votre nouveau personnage repart de zéro et ne récupère pas les connaissances de son prédécesseur.
+Pour aller plus loin : [Construire un personnage, pas un profil de joueur](../ensemble/02-interpreter-son-personnage.md).
