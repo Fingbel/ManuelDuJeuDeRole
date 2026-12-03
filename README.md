@@ -32,8 +32,6 @@ Le mode d'emploi pratique du serveur : créer un personnage, jouer une scène, F
 #### Avant de jouer
 
 - [Avant-propos](docs/avant-propos.md)
-- [Petit glossaire](docs/glossaire.md)
-- [Pour bien débuter](docs/pour-bien-debuter.md)
 
 #### Les chapitres
 

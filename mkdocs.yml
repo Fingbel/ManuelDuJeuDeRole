@@ -57,10 +57,6 @@ markdown_extensions:
 plugins:
   - search:
       lang: fr
-  - print-site:
-      print_page_title: Version intégrale
-      add_to_navigation: true
-      add_print_site_banner: false
 
 nav:
   - Accueil: index.md
@@ -78,8 +74,6 @@ nav:
       - Un dernier conseil: guide/10-un-dernier-conseil.md
   - Jouer ensemble:
       - Avant-propos: avant-propos.md
-      - Petit glossaire: glossaire.md
-      - Pour bien débuter: pour-bien-debuter.md
       - Chapitre I — La narration collective: 01-narration-collective.md
       - Chapitre II — Interpréter son personnage: 02-interpreter-son-personnage.md
       - Chapitre III — Le conflit comme moteur narratif: 03-le-conflit-comme-moteur-narratif.md

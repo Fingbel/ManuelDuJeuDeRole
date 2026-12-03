@@ -5,7 +5,7 @@ La documentation du serveur se compose de deux textes complémentaires.
 - **Jouer sur le serveur** est le mode d'emploi pratique : créer un personnage crédible, jouer une scène, Fear RP et Pain RP, affrontements, mort RP, coma, règles de vie du serveur, staff, glossaire.
 - **Jouer ensemble** pose les principes : l'interprétation, la narration collective, le conflit et ses limites, la mémoire du monde, le jeu en groupe. C'est un état d'esprit, pas une liste d'interdits.
 
-Si vous arrivez sur le serveur et ne savez pas par où commencer, lisez d'abord [Bienvenue dans le jeu de rôle](guide/01-bienvenue.md) et [Pour bien débuter](pour-bien-debuter.md).
+Si vous arrivez sur le serveur et ne savez pas par où commencer, lisez d'abord [Bienvenue dans le jeu de rôle](guide/01-bienvenue.md), puis [Petit glossaire](guide/09-glossaire.md) pour les termes.
 
 ## Jouer sur le serveur
 
@@ -30,8 +30,6 @@ Le texte de référence : pourquoi et comment jouer avec les autres, plutôt que
 ### Avant de jouer
 
 - [Avant-propos](avant-propos.md) — pourquoi ce manuel, et ce qu'il ne prétend pas être.
-- [Petit glossaire](glossaire.md) — RP, IC, OOC, metagaming, powergaming.
-- [Pour bien débuter](pour-bien-debuter.md) — l'essentiel pour une première soirée.
 
 ### Les chapitres
 

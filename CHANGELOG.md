@@ -13,9 +13,21 @@ Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) ; les ve
   retour en zone, règles de vie, staff, glossaire). Le site présente désormais deux parties
   distinctes : le manuel de principes et le guide pratique.
 - Site de lecture statique : MkDocs + thème Material, recherche en français, mode sombre,
-  navigation d'un chapitre à l'autre et page « Version intégrale » pour la lecture continue
-  et l'export PDF (`print-site`).
+  navigation par onglets, page « Version intégrale » pour la lecture continue et l'export PDF.
 - Workflow `.github/workflows/docs.yml` publiant le site sur GitHub Pages à chaque push sur `main`.
+
+### Modifié
+
+- Dédoublonnage des deux documents : « Pour bien débuter » est fusionné dans
+  « Bienvenue dans le jeu de rôle » (section *Premiers pas*), et le petit glossaire du manuel est
+  supprimé au profit de celui du guide, qui est plus complet.
+- Renvois numérotés remplacés par des liens vers les sections, avec des ancres explicites.
+- Le guide passe avant le manuel dans la navigation et les sommaires.
+
+### Supprimé
+
+- Plugin `print-site` et page « Version intégrale » : elle n'était pas utilisée, et son absence
+  lève le seul obstacle à un changement de générateur (Zensical).
 
 ### À faire
 
