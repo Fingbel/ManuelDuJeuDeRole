@@ -70,7 +70,6 @@ En cas de doute, parlez-en d'abord calmement, hors jeu, avec l'autre joueur. Si 
 
 Solliciter le staff n'est pas un aveu d'échec ni une dénonciation : c'est un outil comme un autre pour que le jeu continue.
 
-> Principe de table — Si le joueur s'amuse encore, c'est du jeu. Sinon, c'est une conversation à avoir.
 
 ## 4.8 — Ne pas cibler toujours la même personne
 

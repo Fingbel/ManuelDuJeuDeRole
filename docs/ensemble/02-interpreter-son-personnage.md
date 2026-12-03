@@ -51,5 +51,3 @@ Un personnage peut échouer, être dépassé, faire un mauvais choix, perdre une
 Progresser ne veut pas seulement dire accumuler compétences, ressources et responsabilités. L'évolution peut passer par une perte de confiance, une remise en question, une peur qui s'installe, une ambition abandonnée. Une trahison peut rendre quelqu'un plus prudent sans le transformer de façon spectaculaire.
 
 Il ne faut pas confondre attachement à son personnage et nécessité de préserver sa situation. S'investir, c'est aussi accepter qu'il traverse des périodes difficiles et prenne des directions imprévues.
-
-> Principe de table — Un bon personnage est cohérent, pas invincible.

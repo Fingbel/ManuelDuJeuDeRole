@@ -37,5 +37,3 @@ Cela ne veut pas dire satisfaire les autres à tout prix. Le jeu devient simplem
 Un projet qui échoue, une alliance qui ne se fait pas ou une relation qui prend une tournure inattendue ne sont pas des occasions manquées. Un échec a souvent des conséquences plus intéressantes qu'une réussite.
 
 Il vaut mieux considérer ses intentions comme des directions possibles plutôt que comme des résultats à obtenir. On peut ainsi s'investir dans les projets de son personnage sans transformer chaque obstacle en frustration.
-
-> Principe de table — Vos plans sont des pistes, pas un scénario.

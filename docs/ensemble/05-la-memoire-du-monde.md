@@ -31,5 +31,3 @@ Votre personnage ne peut pas être partout. Des histoires avancent en son absenc
 Son absence ne veut pas dire que le monde doit s'arrêter, ni que les autres doivent attendre son retour. Vous pouvez très bien découvrir une situation après coup, en entendre parler par d'autres, ou n'en jamais connaître tous les détails.
 
 Chaque personnage a son point de vue, ses connaissances, ses relations et ses expériences. Aucun n'a de vision complète.
-
-> Principe de table — Votre personnage n'a pas à être partout. Le monde non plus ne vous attend pas.

@@ -28,7 +28,6 @@ Le jeu permet souvent de tout accumuler, mais votre personnage n'est pas obligé
 
 Ce n'est pas de la mauvaise volonté, c'est de l'interprétation : un personnage qui manque de quelque chose, même quand le jeu le lui permettrait, donne de quoi jouer aux autres.
 
-> Principe de table — Ce que le jeu vous permet d'avoir n'est pas ce dont votre personnage a besoin.
 
 ## 8.4 — Échanger sans monnaie
 
