@@ -2,34 +2,34 @@
 
 ## 5.1 — Les événements laissent des traces
 
-Un monde vivant ne se réinitialise pas après chaque session. Les personnages se souviennent de leurs expériences, les relations évoluent, les communautés sont marquées par ce qu'elles ont traversé.
+Le monde ne se remet pas à zéro entre deux sessions. Votre personnage se souvient de ce qu'il a vécu, les relations évoluent, les communautés restent marquées par ce qu'elles ont traversé.
 
-Une décision politique, une trahison, une catastrophe ou une simple rencontre peuvent avoir des échos longtemps après. Ces conséquences n'ont pas à être spectaculaires : une relation plus distante, une réputation qui bouge, de nouvelles habitudes dans une communauté.
+Une décision politique, une trahison, une catastrophe ou une simple rencontre laissent des traces longtemps après. Ces traces n'ont pas besoin d'être spectaculaires : une relation qui se refroidit, une réputation qui change, une habitude nouvelle dans une communauté.
 
-Cette continuité donne du poids aux actions. Les petites interactions s'accumulent et donnent une identité au monde. Ce qui a été joué peut influencer la suite, même quand les personnages concernés ne sont plus là.
+C'est ce qui donne du poids à vos actions. Les petites interactions s'accumulent et finissent par donner une identité au monde. Ce qui a été joué continue d'agir, même quand les personnages concernés ne sont plus là.
 
-## 5.2 — La réputation et la perception des autres
+## 5.2 — Vous ne décidez pas de votre réputation
 
-Un personnage ne contrôle pas entièrement l'image qu'il donne. Ses actes, ses paroles et les événements auxquels il participe construisent une réputation qui peut différer de la façon dont il se voit.
+Votre personnage ne choisit pas l'image qu'il donne. Ses actes, ses paroles et les événements auxquels il participe construisent une réputation qui peut ne pas correspondre du tout à ce qu'il croit être.
 
-Il peut être jugé fiable par les uns et dangereux par les autres. Une décision qu'il juge nécessaire peut être vécue comme une trahison par ceux qui en subissent les effets. Un acte héroïque peut être lu différemment selon les intérêts de chacun.
+Il peut être jugé fiable par les uns et dangereux par les autres. Une décision qu'il estime nécessaire, d'autres la vivent comme une trahison. Un acte qu'il trouve héroïque peut être lu comme une faute, selon ce que chacun a à y gagner.
 
-Cette diversité de perceptions fait vivre les rumeurs et les réputations. Un personnage peut tenter de se justifier, de corriger une rumeur ou de regagner la confiance de quelqu'un, mais il ne peut pas décider à sa place de ce qu'elle doit penser.
+C'est de là que naissent les rumeurs. Votre personnage peut se justifier, corriger une rumeur ou tenter de regagner la confiance de quelqu'un. Il ne peut pas décider à sa place de ce qu'elle doit penser de lui.
 
-## 5.3 — Construire une continuité
+## 5.3 — Assumez ce qui a déjà été joué
 
-La cohérence du monde ne dépend pas d'un réalisme absolu, mais de la manière dont les joueurs prennent en compte ce qui a déjà été joué.
+La cohérence du monde ne demande pas un réalisme absolu. Elle demande de tenir compte de ce qui a déjà été joué.
 
-Pas besoin de tout documenter ni que chacun se souvienne de tout. Il faut simplement éviter de traiter les événements comme s'ils n'avaient jamais existé dès qu'ils deviennent gênants.
+Vous n'avez pas besoin de tout documenter, ni de vous souvenir de tout. Il suffit d'éviter de traiter un événement comme s'il n'avait jamais eu lieu, dès qu'il devient gênant.
 
-Une communauté qui a traversé une crise ne retrouve pas son fonctionnement initial dès que le calme revient. Une relation brisée par une trahison ne redevient pas ce qu'elle était sans évolution.
+Une communauté qui a traversé une crise ne retrouve pas son fonctionnement d'avant dès que le calme revient. Une relation brisée par une trahison ne redevient pas ce qu'elle était sans que quelque chose évolue.
 
-## 5.4 — Accepter que le monde continue sans soi
+## 5.4 — Le monde continue sans vous
 
-Un personnage n'est pas présent à chaque événement et ne peut pas tout savoir. Des histoires avancent en son absence, des communautés décident sans lui, des relations évoluent sans témoin.
+Votre personnage ne peut pas être partout. Des histoires avancent en son absence, des communautés décident sans lui, des relations évoluent sans témoin.
 
-Son absence ne signifie pas que le monde doit s'arrêter ni que les autres doivent attendre son retour. Il est tout à fait possible de découvrir une situation après coup, d'en entendre parler par d'autres ou de n'en connaître jamais tous les détails.
+Son absence ne veut pas dire que le monde doit s'arrêter, ni que les autres doivent attendre son retour. Vous pouvez très bien découvrir une situation après coup, en entendre parler par d'autres, ou n'en jamais connaître tous les détails.
 
-Chaque personnage a son propre point de vue, avec ses connaissances, ses relations et ses expériences. Aucun ne peut prétendre avoir une vision complète.
+Chaque personnage a son point de vue, ses connaissances, ses relations et ses expériences. Aucun n'a de vision complète.
 
 > Principe de table — Votre personnage n'a pas à être partout. Le monde non plus ne vous attend pas.
