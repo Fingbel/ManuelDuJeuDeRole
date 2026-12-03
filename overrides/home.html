@@ -22,28 +22,26 @@
 ] %}
 
 {% block content %}
-<div class="hero">
-  <h1>{{ config.site_name }}</h1>
-  <p>{{ config.site_description }}</p>
-  <p class="hero-actions">
-    <a class="md-button md-button--primary" href="{{ 'serveur/01-bienvenue/' | url }}">Commencer</a>
-    <a class="md-button" href="{{ 'ensemble/' | url }}">Les principes</a>
-  </p>
-</div>
-
-<div class="md-typeset">
-  <div class="grid cards">
-    <ul>
-      {% for d in destinations %}
-      <li>
-        <p><strong>{{ d.titre }}</strong></p>
-        <p>{{ d.resume }}</p>
-        <p><a href="{{ d.lien | url }}">{{ d.action }} →</a></p>
-      </li>
-      {% endfor %}
-    </ul>
+<div class="home">
+  <div class="hero">
+    <h1>{{ config.site_name }}</h1>
+    <p>{{ config.site_description }}</p>
   </div>
-</div>
 
-{{ page.content }}
+  <div class="md-typeset home-cards">
+    <div class="grid cards">
+      <ul>
+        {% for d in destinations %}
+        <li>
+          <p><strong>{{ d.titre }}</strong></p>
+          <p>{{ d.resume }}</p>
+          <p><a href="{{ d.lien | url }}">{{ d.action }} →</a></p>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+
+  <div class="md-typeset home-intro">{{ page.content }}</div>
+</div>
 {% endblock %}

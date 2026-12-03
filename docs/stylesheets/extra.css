@@ -116,10 +116,10 @@
   }
 }
 
-/* Page d'accueil : bandeau de titre et cartes de destination */
+/* Page d'accueil : bandeau et cartes sur toute la largeur */
 .hero {
-  margin: 0 0 2.5rem;
-  padding: 2.2rem 2rem 1.7rem;
+  margin: 0 0 2rem;
+  padding: 3rem 2.6rem 2.6rem;
   border-radius: 6px;
   background: linear-gradient(160deg, var(--md-primary-fg-color) 0%, var(--md-primary-fg-color--dark) 100%);
 }
@@ -127,26 +127,26 @@
 .hero h1 {
   margin: 0 0 0.4rem;
   color: #fbf8f2;
-  font-size: 2.3rem;
+  font-size: 2.9rem;
 }
 
 .hero p,
 .hero .md-typeset p {
   margin: 0;
-  font-size: 0.95rem;
+  font-size: 1rem;
   line-height: 1.6;
   color: #e6dbc9;
   text-align: left;
 }
 
-.hero .md-button {
-  margin-top: 1.3rem;
+.home-cards .grid.cards > ul > li {
+  padding: 1.1rem 1.3rem;
 }
 
-.hero .md-button--primary {
-  background-color: var(--md-accent-fg-color);
-  border-color: var(--md-accent-fg-color);
-  color: #ffffff;
+/* Le texte d'introduction garde une mesure lisible même quand la page est large */
+.home-intro {
+  max-width: 44rem;
+  margin-top: 2.4rem;
 }
 
 /* Cartes : la bordure s'allume au survol */
@@ -159,6 +159,22 @@
 .md-typeset .grid.cards > ol > li:hover {
   border-color: var(--md-accent-fg-color);
   box-shadow: 0 0 0 1px var(--md-accent-fg-color) inset;
+}
+
+/* Toute la carte est cliquable : le lien s'étend sur la surface de la carte */
+.home-cards .grid.cards > ul > li {
+  position: relative;
+}
+
+.home-cards .grid.cards > ul > li > p > a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 0.2rem;
+}
+
+.home-cards .grid.cards > ul > li:hover strong {
+  color: var(--md-accent-fg-color);
 }
 
 @media print {

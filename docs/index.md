@@ -1,5 +1,8 @@
 ---
 template: home.html
+hide:
+  - navigation
+  - toc
 ---
 
 Ce site rassemble deux textes complémentaires sur le jeu de rôle du serveur.
