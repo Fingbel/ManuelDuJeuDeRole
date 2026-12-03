@@ -1,7 +1,22 @@
-# Outils de documentation / site genere
+# Systeme
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editeurs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Environnements Python et sorties de build
+.venv/
+.venv-*/
 site/
+site-*/
 _build/
 .cache/
 
-Suggested adds .venv/ line after site/. So likely modify that block to include .venv/. Need preserve everything else unchanged exactly. Let's check original:
-
+# Divers
+*.tmp
+*.bak
