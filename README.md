@@ -1,77 +1,102 @@
-# Documentation du serveur
+# Documentation du serveur — sources
 
-**Jouer sur le serveur et jouer ensemble**
+Ce dépôt contient la source du site de documentation du serveur. Les textes sont écrits en
+Markdown dans `docs/`, le site est généré par **MkDocs** avec le thème **Material** et publié
+sur GitHub Pages.
 
-Ce dépôt contient deux textes complémentaires :
+- Site publié : <https://fingbel.github.io/ManuelDuJeuDeRole/> (voir *Publication*)
+- Règles d'écriture et de relecture : [CONTRIBUTING.md](CONTRIBUTING.md)
+- Historique des textes : [CHANGELOG.md](CHANGELOG.md)
 
-- **Jouer sur le serveur** — le mode d'emploi pratique : créer un personnage crédible, jouer ce que sait son personnage, Fear RP, Pain RP, affrontements, mort RP et coma, règles de vie, staff et glossaire.
-- **Jouer ensemble** — un texte de référence sur l'interprétation, la narration collective, le conflit et ses limites, l'économie et le jeu en groupe.
+## Prérequis
 
-Le manuel décrit un état d'esprit, pas une liste d'interdits. Les règles précises, les sanctions et les procédures se trouvent dans le règlement du serveur ; en cas de contradiction, le règlement prévaut.
+Python 3.12 ou plus récent. Rien d'autre : aucune dépendance JavaScript, aucune police
+téléchargée, le site est entièrement statique.
 
-## Sommaire
+## Installation
 
-### Jouer sur le serveur
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
 
-Le mode d'emploi pratique du serveur : créer un personnage, jouer une scène, Fear RP et Pain RP, affrontements, mort RP, règles de vie, glossaire.
+## Aperçu local
 
-- [Introduction](docs/guide/index.md)
-- [1. Bienvenue dans le jeu de rôle](docs/guide/01-bienvenue.md)
-- [2. Les bases du RP](docs/guide/02-les-bases-du-rp.md)
-- [3. Créer son personnage](docs/guide/03-creer-son-personnage.md)
-- [4. Interpréter son personnage](docs/guide/04-interpreter-son-personnage.md)
-- [5. Jouer avec les autres](docs/guide/05-jouer-avec-les-autres.md)
-- [6. Les affrontements et leurs conséquences](docs/guide/06-affrontements-et-consequences.md)
-- [7. Les règles de vie du serveur](docs/guide/07-regles-de-vie-du-serveur.md)
-- [8. Le staff et les demandes d'aide](docs/guide/08-staff-et-demandes-d-aide.md)
-- [9. Petit glossaire](docs/guide/09-glossaire.md)
-- [Un dernier conseil](docs/guide/10-un-dernier-conseil.md)
+```powershell
+.\.venv\Scripts\python.exe -m mkdocs serve
+```
 
-### Jouer ensemble
+Le site s'ouvre sur <http://127.0.0.1:8000/> et se régénère à chaque enregistrement dans
+`docs/` ou `mkdocs.yml`. Pour arrêter le serveur :
 
-#### Avant de jouer
+```powershell
+Get-NetTCPConnection -LocalPort 8000 | ForEach-Object { Stop-Process -Id $_.OwningProcess -Force }
+```
 
-- [Avant-propos](docs/avant-propos.md)
+## Build
 
-#### Les chapitres
+```powershell
+.\.venv\Scripts\python.exe -m mkdocs build --strict
+```
 
-1. [Chapitre I — La narration collective](docs/01-narration-collective.md)
-2. [Chapitre II — Interpréter son personnage](docs/02-interpreter-son-personnage.md)
-3. [Chapitre III — Le conflit comme moteur narratif](docs/03-le-conflit-comme-moteur-narratif.md)
-4. [Chapitre IV — Les limites du conflit](docs/04-les-limites-du-conflit.md)
-5. [Chapitre V — La mémoire du monde](docs/05-la-memoire-du-monde.md)
-6. [Chapitre VI — Jouer en groupe](docs/06-jouer-en-groupe.md)
-7. [Chapitre VII — Jouer devant un public](docs/07-jouer-devant-un-public.md)
-8. [Chapitre VIII — L'économie quand survivre est facile](docs/08-leconomie-quand-survivre-est-facile.md)
+La sortie est écrite dans `site/`, qui est généré et ne doit jamais être commité.
 
-#### Pour finir
+`--strict` transforme en erreur les liens internes cassés et les pages absentes de la `nav` :
+c'est la vérification à lancer avant de pousser.
 
-- [Conclusion — Une histoire à plusieurs](docs/conclusion.md)
-- [Aide-mémoire : les principes de table](docs/aide-memoire.md)
+## Structure
 
-Le sommaire complet, avec les sous-sections de chaque chapitre, se trouve dans [docs/index.md](docs/index.md).
-
-## Organisation du dépôt
-
-| Chemin | Contenu |
+| Chemin | Rôle |
 | --- | --- |
-| `README.md` | Page d'accueil et sommaire rapide. |
-| `docs/index.md` | Sommaire détaillé de la documentation. |
-| `docs/*.md` | Un fichier par chapitre du manuel. |
-| `docs/guide/` | Le guide du survivant, en dix sections. |
-| `mkdocs.yml` | Configuration du site de lecture (thème, sommaire, recherche). |
-| `requirements.txt` | Dépendances du site : MkDocs, Material, print-site. |
-| `CONTRIBUTING.md` | Comment proposer une modification. |
-| `CHANGELOG.md` | Historique des versions du texte. |
+| `docs/index.md` | Accueil du site : bandeau, cartes de destination, sommaire détaillé. |
+| `docs/guide/` | « Jouer sur le serveur » — le mode d'emploi, un fichier par section. |
+| `docs/*.md` | « Jouer ensemble » — l'essai, un fichier par chapitre. |
+| `docs/stylesheets/extra.css` | Palette, typographie, bandeau d'accueil, cartes. |
+| `mkdocs.yml` | Navigation, thème, extensions Markdown, recherche. |
+| `requirements.txt` | Dépendances du site, versions bornées. |
+| `.github/workflows/docs.yml` | Publication automatique sur GitHub Pages. |
 
-## Contribuer
+## Publication
 
-Les corrections, précisions et reformulations passent par une branche et une relecture : voir [CONTRIBUTING.md](CONTRIBUTING.md).
+Chaque push sur `main` déclenche le workflow : installation des dépendances, puis
+`mkdocs gh-deploy`, qui reconstruit le site et le pousse sur la branche `gh-pages`.
 
-## Aide-mémoire
+La première fois, GitHub Pages doit être activé à la main :
+*Settings* → *Pages* → *Deploy from a branch* → branche `gh-pages`, dossier `/ (root)`.
 
-- Vos plans sont des pistes, pas un scénario.
-- Un bon personnage est cohérent, pas invincible.
-- Jouez la situation, pas le résultat souhaité.
-- Si le joueur s'amuse encore, c'est du jeu. Sinon, c'est une conversation à avoir.
-- Votre personnage n'a pas à être partout. Le monde non plus ne vous attend pas.
+Ensuite, compter une à deux minutes entre le push et la mise à jour du site.
+
+## Conventions techniques
+
+- Un fichier = une page. Noms sans accent, sans espace, en minuscules.
+- Un seul titre de niveau 1 (`#`) par fichier, en première ligne.
+- Sections numérotées `## x.y — Titre`. On ne renvoie plus à une section par son numéro,
+  mais par un lien, avec une ancre explicite posée sur le titre cible pour que le lien
+  survive à une reformulation :
+
+  ```markdown
+  ## 2.5 — Séparer les connaissances du joueur et celles du personnage {#connaissances}
+
+  … voir [la séparation IC/OOC](02-interpreter-son-personnage.md#connaissances).
+  ```
+
+- Toute page nouvelle ou supprimée doit être répercutée dans la `nav` de `mkdocs.yml`,
+  sinon `--strict` échoue.
+- Les couleurs et la typographie se règlent dans `docs/stylesheets/extra.css`, **pas** via
+  `primary` et `accent` dans `mkdocs.yml` : Material déclare ses variables sur `<body>`,
+  une palette posée sur `:root` serait ignorée. Les surcharges visent donc les mêmes
+  sélecteurs.
+- Le bandeau d'accueil et les cartes utilisent du HTML dans `docs/index.md`
+  (`<div class="hero" markdown>`, `<div class="grid cards" markdown>`), permis par
+  l'extension `md_in_html`.
+
+## Pièges connus
+
+- **CRLF** : les fichiers sont enregistrés en CRLF sous Windows, `.gitattributes` les
+  normalise en LF. Les avertissements `CRLF will be replaced by LF` au commit sont normaux.
+- **Fin de vie de Material** annoncée au 5 mai 2027. Son successeur, Zensical, lit le même
+  `mkdocs.yml` : le projet a été buildé avec les deux, la sortie est équivalente. La bascule
+  ne demandera que de remplacer `mkdocs` par `zensical` dans les commandes et d'adapter la
+  publication (`gh-deploy` n'existe pas côté Zensical).
+- **Recherche** : index généré au build, pas de service externe. Un ajout de page est pris
+  en compte automatiquement.
