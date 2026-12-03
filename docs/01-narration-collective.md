@@ -38,7 +38,7 @@ Un projet qui échoue, une alliance qui ne se fait pas ou une relation qui prend
 
 Il vaut mieux considérer ses intentions comme des directions possibles plutôt que comme des résultats à obtenir. On peut ainsi s'investir dans les projets de son personnage sans transformer chaque obstacle en frustration.
 
-Principe de table — Vos plans sont des pistes, pas un scénario.
+> Principe de table — Vos plans sont des pistes, pas un scénario.
 
 ---
 

@@ -1,0 +1,45 @@
+/* Confort de lecture : colonne plus étroite, texte plus aéré, prose justifiée */
+
+.md-grid {
+  max-width: 72rem;
+}
+
+.md-typeset {
+  font-size: 0.82rem;
+  line-height: 1.75;
+}
+
+.md-typeset p {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+
+/* Les « Principes de table » ressortent comme des encadrés de marge */
+.md-typeset blockquote {
+  border-left: 3px solid var(--md-accent-fg-color);
+  background: var(--md-code-bg-color);
+  padding: 0.6rem 0.9rem;
+  border-radius: 0 4px 4px 0;
+  font-style: normal;
+}
+
+.md-typeset blockquote p {
+  text-align: left;
+}
+
+/* Chapitres : le titre respire */
+.md-typeset h1 {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.md-typeset h2 {
+  margin-top: 2em;
+}
+
+@media print {
+  .md-typeset {
+    font-size: 11pt;
+  }
+}

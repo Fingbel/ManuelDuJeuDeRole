@@ -40,6 +40,8 @@ Le sommaire complet, avec les sous-sections de chaque chapitre, se trouve dans [
 | `docs/index.md` | Sommaire détaillé de la documentation. |
 | `docs/*.md` | Un fichier par chapitre du manuel. |
 | `docs/archive/` | Version monolithique d'origine, conservée comme référence. |
+| `mkdocs.yml` | Configuration du site de lecture (thème, sommaire, recherche). |
+| `requirements.txt` | Dépendances du site : MkDocs, Material, print-site. |
 | `CONTRIBUTING.md` | Comment proposer une modification. |
 | `CHANGELOG.md` | Historique des versions du texte. |
 

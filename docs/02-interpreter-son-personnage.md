@@ -52,7 +52,7 @@ Progresser ne veut pas seulement dire accumuler compétences, ressources et resp
 
 Il ne faut pas confondre attachement à son personnage et nécessité de préserver sa situation. S'investir, c'est aussi accepter qu'il traverse des périodes difficiles et prenne des directions imprévues.
 
-Principe de table — Un bon personnage est cohérent, pas invincible.
+> Principe de table — Un bon personnage est cohérent, pas invincible.
 
 ---
 

@@ -20,7 +20,7 @@ L'audience qui pèse sur la scène. Un personnage qui prend une décision pour p
 
 Les relations qui se construisent hors jeu. Une amitié, une rivalité ou un conflit entre streamers qui se prolonge en jeu : ce que les joueurs vivent entre eux ne devient pas l'histoire de leurs personnages, ni l'inverse.
 
-Principe de table — Votre personnage n'a ni abonnés, ni audience, ni statut de streamer.
+> Principe de table — Votre personnage n'a ni abonnés, ni audience, ni statut de streamer.
 
 ## 7.3 — Quand la relation avec le public déborde sur le jeu
 

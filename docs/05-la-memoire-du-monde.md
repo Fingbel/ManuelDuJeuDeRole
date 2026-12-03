@@ -32,7 +32,7 @@ Son absence ne signifie pas que le monde doit s'arrêter ni que les autres doive
 
 Chaque personnage a son propre point de vue, avec ses connaissances, ses relations et ses expériences. Aucun ne peut prétendre avoir une vision complète.
 
-Principe de table — Votre personnage n'a pas à être partout. Le monde non plus ne vous attend pas.
+> Principe de table — Votre personnage n'a pas à être partout. Le monde non plus ne vous attend pas.
 
 ---
 

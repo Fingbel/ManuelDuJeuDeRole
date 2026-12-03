@@ -6,6 +6,13 @@ Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) ; les ve
 
 ## [Non publié]
 
+### Ajouté
+
+- Site de lecture statique : MkDocs + thème Material, recherche en français, mode sombre,
+  navigation d'un chapitre à l'autre et page « Tout le manuel » pour la lecture continue
+  et l'export PDF (`print-site`).
+- Workflow `.github/workflows/docs.yml` publiant le site sur GitHub Pages à chaque push sur `main`.
+
 ### À faire
 
 - Décider de la licence du texte.

@@ -46,7 +46,7 @@ Une confrontation peut être excellente sans vainqueur net : compromis, impasse,
 
 Chercher systématiquement le dernier mot, imposer sa version ou obtenir le meilleur résultat rend vite les échanges stériles.
 
-Principe de table — Jouez la situation, pas le résultat souhaité. Une confrontation n'a pas besoin de se terminer comme vous l'aviez imaginé pour être une bonne scène de RP.
+> Principe de table — Jouez la situation, pas le résultat souhaité. Une confrontation n'a pas besoin de se terminer comme vous l'aviez imaginé pour être une bonne scène de RP.
 
 ## 3.6 — Savoir faire évoluer une histoire
 

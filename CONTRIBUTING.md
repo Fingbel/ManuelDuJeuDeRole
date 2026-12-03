@@ -27,6 +27,29 @@ docs: précise le rôle du staff au 4.6
 style: allège la formulation du 8.3
 ```
 
+## Prévisualiser en local
+
+Le site est généré par MkDocs + Material. Une seule fois, dans le dossier du projet :
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+Ensuite, pour lire et relire :
+
+```powershell
+.\.venv\Scripts\python.exe -m mkdocs serve
+```
+
+Le site s'ouvre sur <http://127.0.0.1:8000/> et se régénère à chaque enregistrement. Pour arrêter le serveur :
+
+```powershell
+Get-NetTCPConnection -LocalPort 8000 | ForEach-Object { Stop-Process -Id $_.OwningProcess -Force }
+```
+
+Le dossier `site/` est le résultat du build : il n'est jamais commité, `.gitignore` s'en charge.
+
 ## Règles d'écriture
 
 - **Français**, ton du manuel : sobre, à la deuxième personne, sans jargon.

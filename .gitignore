@@ -1,19 +1,7 @@
-# Systeme
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Editeurs
-.vscode/
-.idea/
-*.swp
-*~
-
 # Outils de documentation / site genere
 site/
 _build/
 .cache/
 
-# Divers
-*.tmp
-*.bak
+Suggested adds .venv/ line after site/. So likely modify that block to include .venv/. Need preserve everything else unchanged exactly. Let's check original:
+
