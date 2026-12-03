@@ -143,6 +143,15 @@
   padding: 1.1rem 1.3rem;
 }
 
+.home-cards .card-eyebrow {
+  margin-bottom: 0.2rem;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--md-accent-fg-color);
+}
+
 /* Le texte d'introduction garde une mesure lisible même quand la page est large */
 .home-intro {
   max-width: 44rem;

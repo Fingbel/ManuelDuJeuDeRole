@@ -8,14 +8,16 @@
 
 {% set destinations = [
   {
+    "sur_titre": "Pour commencer",
     "titre": "Jouer sur le serveur",
-    "resume": "Créer un personnage crédible, jouer une scène, Fear RP et Pain RP, affrontements, mort RP, coma, règles de vie, staff et glossaire.",
+    "resume": "Personnage, scène, Fear RP et Pain RP, affrontements, mort RP, règles de vie, staff. Dix minutes, et vous savez où vous mettez les pieds.",
     "lien": "serveur/01-bienvenue/",
     "action": "Premiers pas"
   },
   {
+    "sur_titre": "Pour aller plus loin",
     "titre": "Jouer ensemble",
-    "resume": "La narration collective, le conflit et ses limites, la mémoire du monde, le jeu en groupe, le streaming et l'économie.",
+    "resume": "Pourquoi ces règles existent, ce que le conflit apporte, comment un monde garde la mémoire de ce qui s'y est passé.",
     "lien": "ensemble/",
     "action": "Le texte de fond"
   }
@@ -24,7 +26,7 @@
 {% block content %}
 <div class="home">
   <div class="hero">
-    <h1>{{ config.site_name }}</h1>
+    <h1>{{ config.extra.get('hero_title') or config.site_name }}</h1>
     <p>{{ config.site_description }}</p>
   </div>
 
@@ -33,6 +35,7 @@
       <ul>
         {% for d in destinations %}
         <li>
+          <p class="card-eyebrow">{{ d.sur_titre }}</p>
           <p><strong>{{ d.titre }}</strong></p>
           <p>{{ d.resume }}</p>
           <p><a href="{{ d.lien | url }}">{{ d.action }} →</a></p>
