@@ -1,15 +1,13 @@
 # Configuration de Pages CMS (pagescms.org).
 #
-# Ce fichier ne change rien au site : il décrit uniquement ce que l'interface
-# d'édition propose. Chaque enregistrement est un commit sur la branche
-# courante, qui déclenche la publication comme n'importe quel push.
+# Ce fichier ne change rien au site : il décrit uniquement ce que l’interface
+# d’édition propose. Chaque enregistrement est un commit sur la branche
+# courante, qui déclenche la publication comme n’importe quel push.
 #
-# Les pages n'ont pas de champ de titre : le titre est le premier titre de
+# Les pages n’ont pas de champ de titre : le titre est le premier titre de
 # niveau 1 du texte, et il se modifie dans le corps de la page.
 #
-# `operations: false` désactive la création, le renommage et la suppression :
-# une nouvelle section se crée en déposant un fichier `NN-nom.md` dans le
-# dossier concerné, où `NN` fixe sa place dans la section.
+# `operations: false` désactive la création, le renommage et la suppression.
 
 content:
   - name: serveur
