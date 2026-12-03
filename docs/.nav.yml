@@ -1,0 +1,13 @@
+# Navigation du site.
+#
+# L'ordre des onglets est fixé ici, une fois. À l'intérieur de chaque dossier,
+# les pages sont triées par nom de fichier, et tout fichier ajouté apparaît
+# automatiquement à la fin de sa section : plus besoin de déclarer une page
+# nulle part pour qu'elle existe.
+append_unmatched: true
+
+nav:
+  - Accueil: index.md
+  - Jouer sur le serveur: serveur
+  - Jouer ensemble: ensemble
+  - Glossaire: glossaire

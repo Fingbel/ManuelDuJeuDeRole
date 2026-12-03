@@ -65,8 +65,9 @@ Le dossier `site/` est le résultat du build : il n'est jamais commité, `.gitig
 - Un dossier par document (`docs/serveur/`, `docs/ensemble/`), une page par section, nommée sans accent et préfixée par son numéro : `04-les-limites-du-conflit.md`.
 - Chaque document commence par son `index.md` (introduction) et se termine par ses pages de clôture numérotées comme les autres.
 - **Le contenu ne porte aucune navigation.** Pas de lien « retour au sommaire », pas de sommaire interne, pas de pied de page : la navigation est rendue par le thème (onglets, barre latérale, liens précédent/suivant, recherche).
-- Toute page nouvelle ou supprimée se déclare dans la `nav` de `mkdocs.yml`, sinon `mkdocs build --strict` échoue.
-- Les pages de destination de l'accueil — bandeau de titre et cartes — vivent dans `overrides/home.html`, pas dans `docs/index.md`.
+- Toute page nouvelle ou supprimée est prise en compte automatiquement : la navigation est générée depuis l'arborescence, et `.nav.yml` ne fixe que l'ordre des onglets. Un fichier ajouté apparaît à la fin de sa section ; son préfixe numérique décide de sa place.
+- Les pages s'éditent aussi depuis Pages CMS (`pagescms.org`), décrit par `.pages.yml` : l'éditeur voit un formulaire, chaque enregistrement devient un commit, et le titre se modifie dans le corps de la page.
+- La page d'accueil n'est pas éditable depuis le CMS, volontairement : son front matter (`template: home.html`, `hide:`) pilote le gabarit du site. Le bandeau et les cartes de destination vivent dans `overrides/home.html`.
 - Toute modification de fond se note dans `CHANGELOG.md`.
 
 ## Relecture

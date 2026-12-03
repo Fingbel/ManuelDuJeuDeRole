@@ -1,5 +1,5 @@
 site_name: Documentation du serveur
-site_description: Ce qu'il faut savoir pour jouer sur le serveur — et ce qui fait qu'une scène devient une histoire.
+site_description: Ce qu'il faut savoir pour jouer sur le serveur â€” et ce qui fait qu'une scÃ¨ne devient une histoire.
 site_url: https://fingbel.github.io/ManuelDuJeuDeRole/
 docs_dir: docs
 site_dir: site
@@ -42,7 +42,7 @@ extra_css:
 
 extra:
   generator: false
-  hero_title: Un monde à plusieurs
+  hero_title: Un monde Ã  plusieurs
 
 markdown_extensions:
   - admonition
@@ -58,29 +58,4 @@ markdown_extensions:
 plugins:
   - search:
       lang: fr
-
-nav:
-  - Accueil: index.md
-  - Jouer sur le serveur:
-      - Introduction: serveur/index.md
-      - 1. Bienvenue dans le jeu de rôle: serveur/01-bienvenue.md
-      - 2. Les bases du RP: serveur/02-les-bases-du-rp.md
-      - 3. Créer son personnage: serveur/03-creer-son-personnage.md
-      - 4. Interpréter son personnage: serveur/04-interpreter-son-personnage.md
-      - 5. Jouer avec les autres: serveur/05-jouer-avec-les-autres.md
-      - 6. Les affrontements et leurs conséquences: serveur/06-affrontements-et-consequences.md
-      - 7. Les règles de vie du serveur: serveur/07-regles-de-vie-du-serveur.md
-      - 8. Le staff et les demandes d'aide: serveur/08-staff-et-demandes-d-aide.md
-      - 9. Un dernier conseil: serveur/09-un-dernier-conseil.md
-  - Jouer ensemble:
-      - Introduction: ensemble/index.md
-      - 1. La narration collective: ensemble/01-narration-collective.md
-      - 2. Interpréter son personnage: ensemble/02-interpreter-son-personnage.md
-      - 3. Le conflit comme moteur narratif: ensemble/03-le-conflit-comme-moteur-narratif.md
-      - 4. Les limites du conflit: ensemble/04-les-limites-du-conflit.md
-      - 5. La mémoire du monde: ensemble/05-la-memoire-du-monde.md
-      - 6. Jouer en groupe: ensemble/06-jouer-en-groupe.md
-      - 7. L'économie quand survivre est facile: ensemble/07-leconomie-quand-survivre-est-facile.md
-      - 8. Une histoire à plusieurs: ensemble/08-conclusion.md
-      - 9. Aide-mémoire: ensemble/09-aide-memoire.md
-  - Glossaire: glossaire/index.md
+  - awesome-nav

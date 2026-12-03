@@ -49,9 +49,11 @@ c'est la vérification à lancer avant de pousser.
 | Chemin | Rôle |
 | --- | --- |
 | `docs/index.md` | Accueil : texte d'introduction uniquement. |
+| `docs/.nav.yml` | Ordre des onglets. Les pages, elles, sont trouvées dans l'arborescence. |
 | `docs/serveur/` | « Jouer sur le serveur » — introduction et neuf sections numérotées. |
 | `docs/ensemble/` | « Jouer ensemble » — introduction, sept chapitres, conclusion, aide-mémoire. |
 | `docs/glossaire/` | Le glossaire, page unique, onglet séparé. |
+| `.pages.yml` | Configuration de Pages CMS : ce qui est modifiable depuis l'interface d'édition. |
 | `overrides/home.html` | Gabarit de l'accueil : bandeau de titre et cartes de destination. |
 | `docs/stylesheets/extra.css` | Palette, typographie, bandeau d'accueil, cartes. |
 | `mkdocs.yml` | Navigation, thème, extensions Markdown, recherche. |
@@ -82,8 +84,9 @@ Ensuite, compter une à deux minutes entre le push et la mise à jour du site.
   … voir [la séparation IC/OOC](02-interpreter-son-personnage.md#connaissances).
   ```
 
-- Toute page nouvelle ou supprimée doit être répercutée dans la `nav` de `mkdocs.yml`,
-  sinon `--strict` échoue.
+- Toute page nouvelle ou supprimée est prise en compte automatiquement : la `nav` n'est plus
+  écrite à la main, elle est générée depuis l'arborescence par `awesome-nav`, et `docs/.nav.yml`
+  ne fixe que l'ordre des onglets. Un fichier ajouté apparaît à la fin de sa section.
 - Les couleurs et la typographie se règlent dans `docs/stylesheets/extra.css`, **pas** via
   `primary` et `accent` dans `mkdocs.yml` : Material déclare ses variables sur `<body>`,
   une palette posée sur `:root` serait ignorée. Les surcharges visent donc les mêmes
