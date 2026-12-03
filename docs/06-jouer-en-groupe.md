@@ -4,7 +4,7 @@
 
 Une faction, un clan ou une communauté n'est pas un personnage supplémentaire : c'est un ensemble de personnages qui ont chacun leurs raisons d'y être. Ils peuvent ne pas être tous d'accord, avoir des loyautés différentes et des doutes. Un groupe où tout le monde pense la même chose est un groupe plat.
 
-## 6.2 — Le nombre ne donne pas de droits supplémentaires
+## 6.2 — Le nombre ne donne pas de droits supplémentaires {#poids-du-nombre}
 
 Être nombreux ou bien équipé donne des avantages en fiction, mais pas celui de supprimer les possibilités de réaction des plus petits. Un groupe qui écrase systématiquement les autres par le nombre finit par vider le jeu de son sens, pour eux comme pour lui.
 

@@ -4,7 +4,7 @@
 
 Beaucoup de joueurs diffusent leur jeu. C'est une pratique légitime, qui amène du monde et de la visibilité au serveur. Mais elle introduit dans la scène un acteur que les personnages ne connaissent pas : le public.
 
-Ce public voit parfois plus que ce que le personnage sait, et il peut réagir en direct. Les règles de la séparation IC/OOC (2.5) valent donc ici avec une force particulière : ce qui passe par un chat, une vidéo ou un commentaire ne doit jamais guider le jeu d'un personnage.
+Ce public voit parfois plus que ce que le personnage sait, et il peut réagir en direct. Les règles de la [séparation IC/OOC](02-interpreter-son-personnage.md#connaissances) valent donc ici avec une force particulière : ce qui passe par un chat, une vidéo ou un commentaire ne doit jamais guider le jeu d'un personnage.
 
 ## 7.2 — Le streamer joue un personnage, pas son audience
 
@@ -40,7 +40,7 @@ Le streamer porte une responsabilité plus grande. Il influence son audience, so
 
 ## 7.4 — Pratiques simples pour que ça se passe bien
 
-Prévenez vos partenaires de scène que vous diffusez, surtout lors de scènes personnelles ou sensibles (voir 4.9).
+Prévenez vos partenaires de scène que vous diffusez, surtout lors de scènes personnelles ou sensibles (voir [les thèmes sensibles et l'arrêt de scène](04-les-limites-du-conflit.md#themes-sensibles)).
 
 Décalez votre diffusion de quelques minutes pour éviter qu'un joueur ne soit repéré en temps réel, et ne regardez jamais le live d'un autre pour savoir où il est ou ce qu'il fait.
 

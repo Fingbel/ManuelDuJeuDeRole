@@ -88,7 +88,7 @@ Une rivalité durable est possible, mais elle reste un jeu à deux : si l'un des
 
 Si vous vous sentez visé de façon répétée, dites-le calmement hors jeu à l'autre joueur, puis au staff si cela ne change rien. Ce n'est pas une faiblesse : c'est ce qui permet au conflit de rester du jeu.
 
-## 4.9 — Les thèmes sensibles et l'arrêt de scène
+## 4.9 — Les thèmes sensibles et l'arrêt de scène {#themes-sensibles}
 
 Certains thèmes (violences graves, torture, agressions, deuil, discrimination) peuvent toucher un joueur bien plus que ce qu'on imaginait. Les limites précises sont fixées par le règlement du serveur.
 

@@ -2,12 +2,30 @@
 
 La documentation du serveur se compose de deux textes complémentaires.
 
-- **Le manuel du jeu de rôle** pose les principes : l'interprétation, la narration collective, le conflit et ses limites, la mémoire du monde, le jeu en groupe. C'est un état d'esprit, pas une liste d'interdits.
 - **Le guide du survivant** est le mode d'emploi pratique : créer un personnage crédible, jouer une scène, Fear RP et Pain RP, affrontements, mort RP, coma, règles de vie du serveur, staff, glossaire.
+- **Le manuel du jeu de rôle** pose les principes : l'interprétation, la narration collective, le conflit et ses limites, la mémoire du monde, le jeu en groupe. C'est un état d'esprit, pas une liste d'interdits.
 
 Si vous arrivez sur le serveur et ne savez pas par où commencer, lisez d'abord [Pour bien débuter](pour-bien-debuter.md) et [Bienvenue dans le jeu de rôle](guide/01-bienvenue.md).
 
+## Le guide du survivant
+
+Le mode d'emploi du serveur : ce qu'on attend de vous en scène, les règles concrètes et les termes à connaître.
+
+- [Introduction — Manuel pratique du jeu de rôle](guide/index.md)
+- [1. Bienvenue dans le jeu de rôle](guide/01-bienvenue.md)
+- [2. Les bases du RP](guide/02-les-bases-du-rp.md)
+- [3. Créer son personnage](guide/03-creer-son-personnage.md)
+- [4. Interpréter son personnage](guide/04-interpreter-son-personnage.md)
+- [5. Jouer avec les autres](guide/05-jouer-avec-les-autres.md)
+- [6. Les affrontements et leurs conséquences](guide/06-affrontements-et-consequences.md)
+- [7. Les règles de vie du serveur](guide/07-regles-de-vie-du-serveur.md)
+- [8. Le staff et les demandes d'aide](guide/08-staff-et-demandes-d-aide.md)
+- [9. Petit glossaire](guide/09-glossaire.md)
+- [Un dernier conseil](guide/10-un-dernier-conseil.md)
+
 ## Le manuel du jeu de rôle
+
+Le texte de référence : pourquoi et comment jouer avec les autres, plutôt que quoi faire.
 
 ### Avant de jouer
 
@@ -86,17 +104,3 @@ Si vous arrivez sur le serveur et ne savez pas par où commencer, lisez d'abord 
 
 - [Conclusion — Une histoire à plusieurs](conclusion.md)
 - [Aide-mémoire : les principes de table](aide-memoire.md)
-
-## Le guide du survivant
-
-- [Introduction — Manuel pratique du jeu de rôle](guide/index.md)
-- [1. Bienvenue dans le jeu de rôle](guide/01-bienvenue.md)
-- [2. Les bases du RP](guide/02-les-bases-du-rp.md)
-- [3. Créer son personnage](guide/03-creer-son-personnage.md)
-- [4. Interpréter son personnage](guide/04-interpreter-son-personnage.md)
-- [5. Jouer avec les autres](guide/05-jouer-avec-les-autres.md)
-- [6. Les affrontements et leurs conséquences](guide/06-affrontements-et-consequences.md)
-- [7. Les règles de vie du serveur](guide/07-regles-de-vie-du-serveur.md)
-- [8. Le staff et les demandes d'aide](guide/08-staff-et-demandes-d-aide.md)
-- [9. Petit glossaire](guide/09-glossaire.md)
-- [Un dernier conseil](guide/10-un-dernier-conseil.md)

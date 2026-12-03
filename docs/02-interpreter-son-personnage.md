@@ -34,7 +34,7 @@ Interpréter, c'est parfois accepter que son personnage se trompe, se contredise
 
 Il ne s'agit pas non plus de chercher le drame permanent. Des réactions ordinaires, des habitudes et de petites contradictions suffisent souvent à donner de la profondeur.
 
-## 2.5 — Séparer les connaissances du joueur et celles du personnage
+## 2.5 — Séparer les connaissances du joueur et celles du personnage {#connaissances}
 
 Le joueur sait souvent des choses que son personnage ignore : il a assisté à une scène en spectateur, lu une conversation hors jeu, découvert une information par un autre canal. Ces connaissances ne doivent pas guider ses décisions en jeu (c'est le metagaming).
 
