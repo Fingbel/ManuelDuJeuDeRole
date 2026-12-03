@@ -1,7 +1,8 @@
 /* ------------------------------------------------------------------
    Identité visuelle : papier, encre et rouille
    ------------------------------------------------------------------ */
-:root {
+:root,
+[data-md-color-primary][data-md-color-accent] {
   --prose-font: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
   --md-primary-fg-color: #4a3728;
   --md-primary-fg-color--light: #6b5240;
@@ -16,7 +17,8 @@
   --md-typeset-a-color: #a4491f;
 }
 
-[data-md-color-scheme="slate"] {
+[data-md-color-scheme="slate"],
+[data-md-color-scheme="slate"][data-md-color-primary] {
   --md-primary-fg-color: #1a1714;
   --md-primary-fg-color--light: #2a241f;
   --md-primary-fg-color--dark: #100e0c;
