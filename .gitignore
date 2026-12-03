@@ -1,0 +1,19 @@
+# Systeme
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editeurs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Outils de documentation / site genere
+site/
+_build/
+.cache/
+
+# Divers
+*.tmp
+*.bak

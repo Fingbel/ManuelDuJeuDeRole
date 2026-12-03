@@ -1,0 +1,8 @@
+# Normalisation des fins de ligne et detection de texte
+* text=auto eol=lf
+
+*.md text
+*.txt text
+*.png binary
+*.jpg binary
+*.pdf binary
