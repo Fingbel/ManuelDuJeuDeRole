@@ -57,7 +57,8 @@ Le dossier `site/` est le résultat du build : il n'est jamais commité, `.gitig
 - **Une idée par paragraphe**, paragraphes séparés par une ligne vide (sinon Markdown les fusionne).
 - **Typographie** : apostrophe typographique (`'`), tiret cadratin (` — `) pour les incises et les titres de sous-section, guillemets français (`« »`).
 - **Titres** : un seul `#` par fichier (le titre du chapitre), les sous-sections numérotées en `##` (`## 4.3 — La proportionnalité des conséquences`).
-- **Pas de contenu propre au serveur** (sanctions, durée, procédures) : ces éléments relèvent du règlement, que le manuel ne fait que citer.
+- **Deux documents, deux registres.** Le *manuel* reste un texte de principes : pas de durée, pas de sanction, pas de procédure. Les règles concrètes du serveur vont dans le *guide du survivant* (`docs/guide/`), et les sanctions dans le règlement du serveur, que ces textes ne font que citer.
+- **Structure** : un fichier par chapitre dans `docs/`, un fichier par section dans `docs/guide/`, noms sans accent.
 
 ## Structure des fichiers
 

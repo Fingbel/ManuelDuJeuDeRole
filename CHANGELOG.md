@@ -8,8 +8,12 @@ Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) ; les ve
 
 ### Ajouté
 
+- **Le guide du survivant** : manuel pratique du serveur en dix sections (bienvenue, bases du RP,
+  création de personnage, Fear RP et Pain RP, jeu avec les autres, affrontements, mort RP, coma,
+  retour en zone, règles de vie, staff, glossaire). Le site présente désormais deux parties
+  distinctes : le manuel de principes et le guide pratique.
 - Site de lecture statique : MkDocs + thème Material, recherche en français, mode sombre,
-  navigation d'un chapitre à l'autre et page « Tout le manuel » pour la lecture continue
+  navigation d'un chapitre à l'autre et page « Version intégrale » pour la lecture continue
   et l'export PDF (`print-site`).
 - Workflow `.github/workflows/docs.yml` publiant le site sur GitHub Pages à chaque push sur `main`.
 
