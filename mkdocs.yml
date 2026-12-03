@@ -1,5 +1,6 @@
-site_name: Manuel du jeu de rôle
-site_description: Principes de l'interprétation et de la narration collective
+site_name: Documentation du serveur
+site_description: Jouer sur le serveur et jouer ensemble — règles pratiques et principes du jeu de rôle.
+site_url: https://fingbel.github.io/ManuelDuJeuDeRole/
 docs_dir: docs
 site_dir: site
 use_directory_urls: true
@@ -24,17 +25,26 @@ theme:
         icon: material/weather-sunny
         name: Passer en mode clair
   features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.indexes
     - navigation.instant
+    - navigation.instant.progress
     - navigation.tracking
     - navigation.sections
     - navigation.footer
     - navigation.top
     - toc.follow
+    - header.autohide
     - search.suggest
     - search.highlight
+    - search.share
 
 extra_css:
   - stylesheets/extra.css
+
+extra:
+  generator: false
 
 markdown_extensions:
   - admonition
@@ -54,7 +64,7 @@ plugins:
 
 nav:
   - Accueil: index.md
-  - Le guide du survivant:
+  - Jouer sur le serveur:
       - Introduction: guide/index.md
       - 1. Bienvenue dans le jeu de rôle: guide/01-bienvenue.md
       - 2. Les bases du RP: guide/02-les-bases-du-rp.md
@@ -66,7 +76,7 @@ nav:
       - 8. Le staff et les demandes d'aide: guide/08-staff-et-demandes-d-aide.md
       - 9. Petit glossaire: guide/09-glossaire.md
       - Un dernier conseil: guide/10-un-dernier-conseil.md
-  - Le manuel du jeu de rôle:
+  - Jouer ensemble:
       - Avant-propos: avant-propos.md
       - Petit glossaire: glossaire.md
       - Pour bien débuter: pour-bien-debuter.md

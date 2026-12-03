@@ -5,8 +5,17 @@
 }
 
 .md-typeset {
-  font-size: 0.82rem;
-  line-height: 1.75;
+  font-size: 0.84rem;
+  line-height: 1.78;
+}
+
+/* La prose est composée en serif : c'est un texte long, pas une interface.
+   L'interface (nav, onglets, recherche) reste en sans-serif. */
+.md-typeset p,
+.md-typeset li,
+.md-typeset blockquote,
+.md-typeset td {
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
 }
 
 .md-typeset p {
@@ -36,6 +45,15 @@
 
 .md-typeset h2 {
   margin-top: 2em;
+}
+
+/* Sur mobile, la justification fatigue : on repasse en fer à gauche */
+@media screen and (max-width: 44.9375em) {
+  .md-typeset p {
+    text-align: left;
+    hyphens: manual;
+    -webkit-hyphens: manual;
+  }
 }
 
 @media print {

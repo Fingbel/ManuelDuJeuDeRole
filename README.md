@@ -1,17 +1,17 @@
-# Manuel du jeu de rôle
+# Documentation du serveur
 
-**Principes de l'interprétation et de la narration collective**
+**Jouer sur le serveur et jouer ensemble**
 
 Ce dépôt contient deux textes complémentaires :
 
-- **Le guide du survivant** — le mode d'emploi pratique du serveur : créer un personnage crédible, jouer ce que sait son personnage, Fear RP, Pain RP, affrontements, mort RP et coma, règles de vie, staff et glossaire.
-- **Le manuel du jeu de rôle** — un texte de référence sur l'interprétation, la narration collective, le conflit et ses limites, l'économie et le jeu en groupe.
+- **Jouer sur le serveur** — le mode d'emploi pratique : créer un personnage crédible, jouer ce que sait son personnage, Fear RP, Pain RP, affrontements, mort RP et coma, règles de vie, staff et glossaire.
+- **Jouer ensemble** — un texte de référence sur l'interprétation, la narration collective, le conflit et ses limites, l'économie et le jeu en groupe.
 
 Le manuel décrit un état d'esprit, pas une liste d'interdits. Les règles précises, les sanctions et les procédures se trouvent dans le règlement du serveur ; en cas de contradiction, le règlement prévaut.
 
 ## Sommaire
 
-### Le guide du survivant
+### Jouer sur le serveur
 
 Le mode d'emploi pratique du serveur : créer un personnage, jouer une scène, Fear RP et Pain RP, affrontements, mort RP, règles de vie, glossaire.
 
@@ -27,7 +27,7 @@ Le mode d'emploi pratique du serveur : créer un personnage, jouer une scène, F
 - [9. Petit glossaire](docs/guide/09-glossaire.md)
 - [Un dernier conseil](docs/guide/10-un-dernier-conseil.md)
 
-### Le manuel du jeu de rôle
+### Jouer ensemble
 
 #### Avant de jouer
 

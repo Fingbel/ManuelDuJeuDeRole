@@ -2,12 +2,12 @@
 
 La documentation du serveur se compose de deux textes complémentaires.
 
-- **Le guide du survivant** est le mode d'emploi pratique : créer un personnage crédible, jouer une scène, Fear RP et Pain RP, affrontements, mort RP, coma, règles de vie du serveur, staff, glossaire.
-- **Le manuel du jeu de rôle** pose les principes : l'interprétation, la narration collective, le conflit et ses limites, la mémoire du monde, le jeu en groupe. C'est un état d'esprit, pas une liste d'interdits.
+- **Jouer sur le serveur** est le mode d'emploi pratique : créer un personnage crédible, jouer une scène, Fear RP et Pain RP, affrontements, mort RP, coma, règles de vie du serveur, staff, glossaire.
+- **Jouer ensemble** pose les principes : l'interprétation, la narration collective, le conflit et ses limites, la mémoire du monde, le jeu en groupe. C'est un état d'esprit, pas une liste d'interdits.
 
-Si vous arrivez sur le serveur et ne savez pas par où commencer, lisez d'abord [Pour bien débuter](pour-bien-debuter.md) et [Bienvenue dans le jeu de rôle](guide/01-bienvenue.md).
+Si vous arrivez sur le serveur et ne savez pas par où commencer, lisez d'abord [Bienvenue dans le jeu de rôle](guide/01-bienvenue.md) et [Pour bien débuter](pour-bien-debuter.md).
 
-## Le guide du survivant
+## Jouer sur le serveur
 
 Le mode d'emploi du serveur : ce qu'on attend de vous en scène, les règles concrètes et les termes à connaître.
 
@@ -23,7 +23,7 @@ Le mode d'emploi du serveur : ce qu'on attend de vous en scène, les règles con
 - [9. Petit glossaire](guide/09-glossaire.md)
 - [Un dernier conseil](guide/10-un-dernier-conseil.md)
 
-## Le manuel du jeu de rôle
+## Jouer ensemble
 
 Le texte de référence : pourquoi et comment jouer avec les autres, plutôt que quoi faire.
 

@@ -1,10 +1,10 @@
-# Le guide du survivant
+# Jouer sur le serveur
 
-**Manuel pratique du jeu de rôle**
+**Le mode d'emploi du serveur**
 
 Bienvenue dans un monde où survivre ne suffit pas. Il va aussi falloir apprendre à vivre avec les autres.
 
-Le [manuel](../index.md) décrit un état d'esprit : l'interprétation, la narration collective, le conflit et ses limites. Ce guide-ci est plus concret. Il explique comment se passe une scène, ce qu'on attend de vous, les règles propres au serveur et les termes que vous entendrez.
+Ce document est le plus concret des deux : il explique comment se passe une scène, ce qu'on attend de vous, les règles propres au serveur et les termes que vous entendrez. Pour le pourquoi — l'interprétation, la narration collective, le conflit et ses limites — lisez [Jouer ensemble](../avant-propos.md).
 
 ## Sommaire
 
