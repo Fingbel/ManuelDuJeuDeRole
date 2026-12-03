@@ -52,9 +52,6 @@ plugins:
       add_to_navigation: true
       add_print_site_banner: false
 
-exclude_docs: |
-  archive/
-
 nav:
   - Accueil: index.md
   - Avant-propos: avant-propos.md
