@@ -1,4 +1,6 @@
-# 1. Bienvenue dans le jeu de rôle
+---
+---
+# 1. Bienvenue dans le jeu de rôle !
 
 Le jeu de rôle tient en une phrase : vous créez un personnage, vous lui donnez une histoire, une personnalité et des objectifs, et vous l'interprétez dans le monde du serveur. Vous ne jouez plus seulement à Project Zomboid pour survivre : vous jouez un survivant qui cherche sa place dans un monde post-apocalyptique.
 
