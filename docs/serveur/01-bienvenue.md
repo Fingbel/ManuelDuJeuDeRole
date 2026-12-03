@@ -2,7 +2,7 @@
 
 Le jeu de rôle tient en une phrase : vous créez un personnage, vous lui donnez une histoire, une personnalité et des objectifs, et vous l'interprétez dans le monde du serveur. Vous ne jouez plus seulement à Project Zomboid pour survivre : vous jouez un survivant qui cherche sa place dans un monde post-apocalyptique.
 
-Vous allez entendre des termes que vous ne connaissez pas encore : RP, HRP, Fear, Pain, Metagaming. Pas de panique, ils sont tous définis dans le [Petit glossaire](09-glossaire.md).
+Vous allez entendre des termes que vous ne connaissez pas encore : RP, HRP, Fear, Pain, Metagaming. Pas de panique, ils sont tous définis dans le [glossaire](../glossaire/index.md).
 
 Votre personnage n'est pas vous. Il peut avoir des opinions différentes, faire des erreurs, avoir peur de choses qui ne vous inquiètent pas. C'est là qu'est l'interprétation.
 

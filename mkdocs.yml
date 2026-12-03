@@ -70,8 +70,7 @@ nav:
       - 6. Les affrontements et leurs conséquences: serveur/06-affrontements-et-consequences.md
       - 7. Les règles de vie du serveur: serveur/07-regles-de-vie-du-serveur.md
       - 8. Le staff et les demandes d'aide: serveur/08-staff-et-demandes-d-aide.md
-      - 9. Petit glossaire: serveur/09-glossaire.md
-      - 10. Un dernier conseil: serveur/10-un-dernier-conseil.md
+      - 9. Un dernier conseil: serveur/09-un-dernier-conseil.md
   - Jouer ensemble:
       - Introduction: ensemble/index.md
       - 1. La narration collective: ensemble/01-narration-collective.md
@@ -84,3 +83,4 @@ nav:
       - 8. L'économie quand survivre est facile: ensemble/08-leconomie-quand-survivre-est-facile.md
       - 9. Une histoire à plusieurs: ensemble/09-conclusion.md
       - 10. Aide-mémoire: ensemble/10-aide-memoire.md
+  - Glossaire: glossaire/index.md

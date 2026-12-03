@@ -18,6 +18,9 @@ Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) ; les ve
 
 ### Modifié
 
+- Le glossaire devient un onglet à part entière (`docs/glossaire/`) : c'est une page de
+  consultation, pas une étape de lecture. « Jouer sur le serveur » repasse à neuf sections,
+  et les seize termes sont classés par ordre alphabétique.
 - Les deux documents adoptent la même forme et la même arborescence : un dossier par document
   (`docs/serveur/`, `docs/ensemble/`), une page par section, une introduction en `index.md`,
   titres numérotés `1.` à `10.` dans les deux cas. « Avant-propos » devient l'introduction de
