@@ -1,5 +1,5 @@
 site_name: Documentation du serveur
-site_description: Ce qu'il faut savoir pour jouer sur le serveur â€” et ce qui fait qu'une scÃ¨ne devient une histoire.
+site_description: Ce qu'il faut savoir pour jouer sur le serveur — et ce qui fait qu'une scène devient une histoire.
 site_url: https://fingbel.github.io/ManuelDuJeuDeRole/
 docs_dir: docs
 site_dir: site
@@ -42,7 +42,7 @@ extra_css:
 
 extra:
   generator: false
-  hero_title: Un monde Ã  plusieurs
+  hero_title: Un monde à plusieurs
 
 markdown_extensions:
   - admonition
