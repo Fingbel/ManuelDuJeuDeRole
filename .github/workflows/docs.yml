@@ -22,5 +22,8 @@ jobs:
       - name: Installer les dependances
         run: pip install -r requirements.txt
 
+      - name: Verifier la documentation
+        run: mkdocs build --strict
+
       - name: Publier sur GitHub Pages
         run: mkdocs gh-deploy --force
