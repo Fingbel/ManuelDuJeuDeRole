@@ -1,4 +1,4 @@
-# Aide-mémoire : les principes de table
+# 10. Aide-mémoire
 
 Vos plans sont des pistes, pas un scénario.
 

@@ -1,4 +1,4 @@
-# Chapitre I — La narration collective
+# 1. La narration collective
 
 ## 1.1 — Un monde partagé, pas une histoire individuelle
 

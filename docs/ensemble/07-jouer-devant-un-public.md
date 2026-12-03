@@ -1,4 +1,4 @@
-# Chapitre VII — Jouer devant un public
+# 7. Jouer devant un public
 
 ## 7.1 — Le streaming change ce qui se passe autour de la scène
 

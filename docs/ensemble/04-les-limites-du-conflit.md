@@ -1,4 +1,4 @@
-# Chapitre IV — Les limites du conflit
+# 4. Les limites du conflit
 
 ## 4.1 — La liberté d'action et ses limites
 

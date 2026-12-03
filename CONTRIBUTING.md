@@ -62,7 +62,8 @@ Le dossier `site/` est le résultat du build : il n'est jamais commité, `.gitig
 
 ## Structure des fichiers
 
-- Un fichier par page, dans `docs/`, nommé sans accent : `04-les-limites-du-conflit.md`.
+- Un dossier par document (`docs/serveur/`, `docs/ensemble/`), une page par section, nommée sans accent et préfixée par son numéro : `04-les-limites-du-conflit.md`.
+- Chaque document commence par son `index.md` (introduction) et se termine par ses pages de clôture numérotées comme les autres.
 - **Le contenu ne porte aucune navigation.** Pas de lien « retour au sommaire », pas de sommaire interne, pas de pied de page : la navigation est rendue par le thème (onglets, barre latérale, liens précédent/suivant, recherche).
 - Toute page nouvelle ou supprimée se déclare dans la `nav` de `mkdocs.yml`, sinon `mkdocs build --strict` échoue.
 - Les pages de destination de l'accueil — bandeau de titre et cartes — vivent dans `overrides/home.html`, pas dans `docs/index.md`.

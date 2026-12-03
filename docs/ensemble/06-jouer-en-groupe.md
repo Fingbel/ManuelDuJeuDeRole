@@ -1,4 +1,4 @@
-# Chapitre VI — Jouer en groupe
+# 6. Jouer en groupe
 
 ## 6.1 — Un groupe est fait de personnages
 

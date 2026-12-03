@@ -18,6 +18,10 @@ Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) ; les ve
 
 ### Modifié
 
+- Les deux documents adoptent la même forme et la même arborescence : un dossier par document
+  (`docs/serveur/`, `docs/ensemble/`), une page par section, une introduction en `index.md`,
+  titres numérotés `1.` à `10.` dans les deux cas. « Avant-propos » devient l'introduction de
+  « Jouer ensemble », « Conclusion » et « Aide-mémoire » deviennent ses sections 9 et 10.
 - Séparation du contenu et de la navigation : les fichiers Markdown ne contiennent plus que
   le titre et la prose. Les liens de retour au sommaire, les sommaires internes et le
   sommaire détaillé de l'accueil sont supprimés ; la navigation est assurée par les onglets,

@@ -1,4 +1,4 @@
-# Chapitre VIII — L'économie quand survivre est facile
+# 8. L'économie quand survivre est facile
 
 ## 8.1 — Sans rareté, pas d'économie
 

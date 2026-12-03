@@ -1,4 +1,4 @@
-# Chapitre II — Interpréter son personnage
+# 2. Interpréter son personnage
 
 ## 2.1 — Construire un personnage, pas un profil de joueur
 

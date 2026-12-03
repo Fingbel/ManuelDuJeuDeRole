@@ -1,4 +1,4 @@
-# Chapitre III — Le conflit comme moteur narratif
+# 3. Le conflit comme moteur narratif
 
 ## 3.1 — Le désaccord fait partie du monde
 

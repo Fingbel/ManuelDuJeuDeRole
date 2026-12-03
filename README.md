@@ -49,8 +49,8 @@ c'est la vérification à lancer avant de pousser.
 | Chemin | Rôle |
 | --- | --- |
 | `docs/index.md` | Accueil : texte d'introduction uniquement. |
-| `docs/guide/` | « Jouer sur le serveur » — le mode d'emploi, un fichier par section. |
-| `docs/*.md` | « Jouer ensemble » — l'essai, un fichier par chapitre. |
+| `docs/serveur/` | « Jouer sur le serveur » — introduction et dix sections numérotées. |
+| `docs/ensemble/` | « Jouer ensemble » — introduction, huit chapitres, conclusion, aide-mémoire. |
 | `overrides/home.html` | Gabarit de l'accueil : bandeau de titre et cartes de destination. |
 | `docs/stylesheets/extra.css` | Palette, typographie, bandeau d'accueil, cartes. |
 | `mkdocs.yml` | Navigation, thème, extensions Markdown, recherche. |
